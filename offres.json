@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:37:49.028Z",
+  "generatedAt": "2026-12-01T23:59:50.778Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,8 +22,23 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 22,
+  "count": 25,
   "offres": [
+    {
+      "externalId": "217BRNK",
+      "title": "Gestionnaire litiges et créances clients (H/F)",
+      "company": "SOCIETE DE DISTRIBUTION DE PRODUITS MARA",
+      "source": "France Travail",
+      "profil": "Recouvrement / contentieux",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDD - 6 Mois",
+      "hours": "39H/semaine\nTravail en journée",
+      "description": "Rattaché(e) au Responsable ADV, vous assurez le suivi et le traitement des dossiers de litiges et de recouvrement, principalement pour notre clientèle française.\n\nEn lien avec différents interlocuteurs internes et externes (clients, transporteurs, assurances.), vous analysez les réclamations, identifiez les causes des litiges et contribuez à la mise en place de solutions adaptées.\n\nVos missions sont :\nAssurer le suivi des réclamations clients : constitution des dossiers, relances et retours aux clients.\nParticiper aux actions de recouvrement en tenant compte des spécificités clients.\nAnalyser la solvabilité des clients et assurer le suivi des créances.\nGérer les dossiers de réclamation/ litiges clients et contribuer à leur résolution.\nAssurer les échanges avec les partenaires commerciaux et logistiques.\nÉlaborer les reportings et indicateurs de suivi, puis les transmettre au manager.\nSuperviser les éventuels dossiers d'assurance.\n\nLes conditions de travail :\n\n- CDD saison\n- 39h hebdomadaires avec application de la Modulation en vigueur dans l'entreprise\n- Statut Agent de Maitrise\n- Travail en Open Space\n- Environnement dynamique et stimulant\n- Entreprise handi-accueillante\n\nEt si le talent que nous recherchons, c'était vous ?\n\nFormation en comptabilité, finance, gestion ou droit idéalement droit du transport (à partir de Bac+2)\nExpérience équivalente d'au moins 2 ans sur une fonction similaire - Une connaissance du secteur des fruits et légumes serait un plus.\n\nPrérequis techniques : Connaissance des procédures administratives client et des mécanismes de comptabilité client. Connaissances juridiques. Maitrise des outils bureautiques (Excel et ERP).\n\nAptitudes professionnelles : Excellentes compétences relationnelles, rigueur, esprit d'initiative et d'analyse, proactivité et travail d'équipe.\n\nLangues : Maîtrise de l'anglais professionnel - la maitrise de l'espagnol serait apprécié.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BRNK",
+      "created": "01/12/2026"
+    },
     {
       "externalId": "216CFTT",
       "title": "Chargé de territoire (H/F)",
@@ -107,6 +122,24 @@
       "created": "24/11/2026"
     },
     {
+      "externalId": "217CGKL",
+      "title": "Secrétaire administratif(ve) et comptable (H/F)",
+      "company": "SUD GEOTECHNIQUE",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Bompas",
+      "minutes": 54,
+      "distanceKm": 34,
+      "contract": "CDD - 6 Mois",
+      "salaryMinBrut": 1897,
+      "salaryMaxBrut": 1897,
+      "salaryRaw": "Mensuel de 1897.35 Euros",
+      "hours": "35H/semaine\nTravail en journée...",
+      "description": "Sud Géotechnique est un bureau d'études géotechniques composé de 7 collaborateurs, dont les bureaux sont situés à BOMPAS (66), à proximité de Perpignan. Nous réalisons des missions d'études géotechniques sur l'ensemble de la région Occitanie.\n\nDans le cadre de notre développement, nous recherchons un(e) secrétaire administratif(ve) et comptable, sous la responsabilité du directeur de l'entreprise.\n\nLe poste est principalement orienté vers des missions administratives et comptables, avec une partie technique liée à notre activité.\n\nVos missions\n1. Gestion administrative\n\nGestion du standard téléphonique et accueil des interlocuteurs.\nPréparation et traitement des dossiers d'appels d'offres.\nGestion administrative courante : courriers, mails, tableaux Excel, classement et archivage.\nÉlaboration et suivi des devis.\nEnregistrement et suivi des commandes clients.\nÉlaboration, mise à jour et suivi du planning des sondeurs.\nOrganisation et coordination des interventions sur le terrain en lien avec les équipes techniques.\nPlanification des interventions en fonction des commandes clients et des disponibilités des équipes.\nTransmission des informations aux équipes de terrain.\nPréparation des dossiers nécessaires aux interventions des sondeurs.\nSuivi des retours de terrain et des documents transmis par les équipes techniques.\n\n2. Gestion comptable\n\nRéception, traitement et suivi des factures clients et fournisseurs.\nSuivi des règlements.\nRelance des factures impayées.\n\n3. Assistance technique\n\nDépouillement et mise en forme des résultats d'études.\nParticipation à la rédaction de rapports d'études géotechniques G1 PGC (loi ELAN).\n\nProfil recherché\nNous recherchons une personne rigoureuse, organisée et polyvalente, capable de s'adapter à différentes missions et de gérer les priorités.\n\nCompétences et qualités attendues :\n\nBonne maîtrise des outils bureautiques, notamment Word et Excel.\nBonnes qualités rédactionnelles et bonne maîtrise de l'orthographe.\nSens de l'organisation et rigueur.\nAutonomie, réactivité et capacité d'adaptation.\nAisance relationnelle et sens de la communication.\n\nConditions du poste\nType de contrat : CDD.\nDurée du travail : 35 heures par semaine.\nLieu de travail : Bompas (66).\nPrise de poste : Dès que possible.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CGKL",
+      "created": "01/12/2026"
+    },
+    {
       "externalId": "217BJGN",
       "title": "Secrétaire (H/F)",
       "company": "Entreprise non précisée",
@@ -122,6 +155,21 @@
       "hours": "35H/semaine\nTravail en journée",
       "description": "L'entreprise\n\nÉditeur de logiciels SaaS, académie IA et créateur de sites web, nous développons et commercialisons nos propres logiciels de gestion auprès de professionnels partout en France. Notre petite équipe grandit et nous renforçons l'accueil et le suivi de nos clients.\n\nVos missions\n\nVous êtes le premier contact de nos clients et prospects, et vous assurez le suivi administratif de l'activité.\n\nAccueil et support clients :\n\nRépondre aux appels entrants, identifier la demande et orienter vers le bon interlocuteur\nTraiter les demandes d'assistance par téléphone, e-mail et tickets, et en garder la trace\nAccompagner les clients dans la prise en main du logiciel (questions d'utilisation courantes)\nTransmettre à l'équipe technique les demandes qui le nécessitent et tenir le client informé\nRappeler les clients et relancer les demandes en attente\n\nGestion administrative et commerciale :\n\nTenir à jour les fiches clients et prospects dans notre outil de suivi\nRépondre aux demandes de contact et de démonstration, planifier les rendez-vous\nPréparer les contrats et suivre leur signature\nÉtablir les factures, suivre les règlements et relancer les impayés\nGérer le courrier, les e-mails et le classement des documents\n\nProfil recherché\n\nFormation Bac à Bac+2 en assistanat, gestion ou relation client\nExcellente expression orale et écrite, orthographe irréprochable\nAisance au téléphone, sens de l'écoute et patience\nÀ l'aise avec les outils informatiques et curieux(se) d'apprendre un logiciel métier\nRigueur, organisation et discrétion (données confidentielles)\nUne expérience en support client est un plus\n\nConditions\n\nPoste basé à Perpignan, du lundi au vendredi\nFormation à nos logiciels assurée à la prise de poste",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BJGN",
+      "created": "30/11/2026"
+    },
+    {
+      "externalId": "216ZGJD",
+      "title": "Secrétaire médicale (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDD - 4 Mois",
+      "hours": "37H/semaine\nTravail en journée",
+      "description": "Nous recherchons pour notre cabinet médical privé un/une secrétaire médicale en CDD pour un remplacement congé maternité de 4 mois qui pourra être renouvelé.\nvos missions:\nAccueil physique des patients en respectant les procédures (identitovigilance,..) prise de RDV, gestion de planning\nGestion et suivi administratif du dossier patient,\nFrappe de compte rendu, Facturation, \nMaitrise de l'informatique, du fonctionnement des caisses de sécurité sociale et de mutuelle,..\n\nUne expérience en tant que secrétaire médicale est impérative.\nPrise de poste rapidement.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGJD",
       "created": "30/11/2026"
     },
     {
@@ -171,6 +219,24 @@
       "created": "27/11/2026"
     },
     {
+      "externalId": "216YGXN",
+      "title": "Agent d'accueil de secrétariat loge (H/F)",
+      "company": "RESIDENCE PERPIGNAN",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDD - 1 Mois",
+      "salaryMinBrut": 1867,
+      "salaryMaxBrut": 1867,
+      "salaryRaw": "Mensuel de 1867.02 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Sous l'autorité du Directeur de la cité  universitaire et de l'agent chef, l'agent d'accueil loge assure :\nMissions et activités principales :\n- Accueil physique et téléphonique du public\n- Poste Central en coordination avec tous les services de la cité universitaire\nActivités principales\n- Accueillir et faciliter la vie des étudiants via l'information\n- Assurer l'accueil téléphonique et physique\n- Gestion des différents mails reçus ou à répondre\n- Entretien de la loge\n- Distribution du courrier\n- Réception des entreprises\n- Gestion des Accès (étudiants, entreprises, tiers, agents ..)  via logiciel ARD\n- Gestion des clés et de leur double\n- Gestion des prêts de matériel (plaques, matériel sportif.)\n- Suivi des contrats parkings et des assurances véhicules étudiants\n- Suivi des rdv arrivées et départs via logiciel Mesrdv pour programmation des EDL pour les agents qd le rdv est validé\n- Informe et guide les étudiants dans les protocoles nuisibles\n- Assure la transmission des informations au service suivant pour assurer un relais\nConnaissances - Savoirs :\n- Connaissance de son environnement professionnel et capacité à s'y adapter\n- Qualité écrite et orale\n- Aisance informatique\nSavoir- faire :\n- Impliquée dans la vie du service\n- Rigoureuse dans la réalisation des tâches demandées\nSavoir être :\n- Accueillante et dynamique\n- Capacité à s'informer et à exécuter en cas de tâches plus complexes\n- Soucieuse de rendre un travail bien fait\n- Autonome\n- Sait travailler en équipe\n\nAmplitude Horaire : 06h00 13h00 / 13h00 20h00 (à définir)\nDu lundi au vendredi",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YGXN",
+      "created": "27/11/2026"
+    },
+    {
       "externalId": "9217336",
       "title": "Formation Secrétaire Assistant Médico-Administratif - Perpignan le 22/03/2027 H/F",
       "company": "Entreprise non précisée",
@@ -181,6 +247,21 @@
       "hours": "",
       "description": "Description\n? Formation Secrétaire Assistant(e) Médico-Administratif (SAMA)\nUn métier clé au sein des établissements de santé et du secteur médico-social !\nLe Secrétaire Assistant Médico-Administratif occupe une fonction essentielle dans les structures de santé et médico-sociales. Il(elle) assure l'accueil, l'organisation administrative et le suivi des dossiers des patients ou usagers.\nInterface entre les professionnels de santé, les patients et les services administratifs, ce professionnel contribue à la qualité de la prise en charge et à la coordination du parcours de soins.\n? Objectifs de la formation\nPréparer et réussir la certification Titre Professionnel Secrétaire Assistant(e) Médico-Administratif\nRNCP afin de maîtriser les activités administratives et de coordination propres aux structures médicales et médico-sociales.\nTitre professionnel de niveau 4\n Compétences visées :\nAccueillir, renseigner et orienter les patients ou usagers\nAssurer la prise en charge médico-administrative et sociale\nOrganiser et gérer les plannings des professionnels de santé\nProduire, retranscrire et assurer le suivi des documents médico-administratifs\nCoordonner le parcours des patients/usagers et mettre à jour leurs dossiers\nGarantir la confidentialité, l'éthique et le respect du secret professionnel\n? Programme structuré en blocs de compétences\n? BC01 - Assurer l'accueil du patient/usager et les activités administratives courantes d'une structure médicale\nAccueillir, renseigner et orienter les patients/usagers\nPlanifier et gérer les rendez-vous\nAssurer la prise en charge médico-administrative et sociale\nProduire et gérer les documents administratifs courants\n? BC02 - Assister les professionnels de santé dans le suivi et la coordination du parcours du patient/usager\nRetranscrire des informations à caractère médical ou social\nAssurer le suivi et la mise à jour des dossiers\nCoordonner les opérations liées au parcours patient/usager\nÉlaborer et actualiser des tableaux de suivi\n? Modalités pédagogiques\nBlended learning (100 % BIOPYK)\nPrésentiel encadré\nDistanciel synchrone (visio)\nE-learning via LMS\n? Certification\nTitre Professionnel Secrétaire Assistant(e) Médico-Administratif - RNCP\nNiveau Bac\n? Dates de la formation\nRentrée : 22/03/\nLieu : 16 Cour Lazare Escarguel Perpignan\n? Débouchés professionnels\nSecrétaire médico-administratif\nSecrétaire médical\nAssistant médico-administratif\nPostes en hôpitaux, cliniques, cabinets médicaux, maisons de retraite ou centres médico-sociaux\nExigences\n? Prérequis :\nNiveau d'entrée : CAP-BEP ou équivalent.\nSélection sur tests pratiques et entretien de motivation.\nAvantages\n Une formation certifiante reconnue par l'État\n Un métier utile, humain et porteur de sens\n Un format blended learning adapté aux adultes en reconversion\n Une pédagogie orientée terrain et compétences\n Une formation éligible aux financements de la formation continue\n Mobilisable dans le cadre des dispositifs France Travail, CPF, financements régionaux ou employeurs.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/9217336",
+      "created": "26/11/2026"
+    },
+    {
+      "externalId": "216XDZT",
+      "title": "Secrétaire administratif Automobile (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "hours": "39H/semaine\nTravail en journée",
+      "description": "Concession Auto \"Voiture sans Permis\" sur Perpignan recherche\n- Secrétaire administratif Automobile (H/F)\n\nVous aurez en charge :\n- Accueil Client Téléphonique et Physique\n- Organisation Atelier (Planning),\n- Facturation et Encaissements, (devis éventuel),\n\nRigueur, Autonomie, Responsabilité...\n\nExpérience souhaitée dans l'automobile\n\nPoste en CDI - 39 heures\nEchelon 5 mini - pour 35 heures : 1929€ mini selon echelon",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XDZT",
       "created": "26/11/2026"
     },
     {
@@ -245,24 +326,6 @@
       "created": "25/11/2026"
     },
     {
-      "externalId": "216VGYT",
-      "title": "Agent administratif / Agente administrative (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - OSSEJA",
-      "minutes": 82,
-      "distanceKm": 52,
-      "contract": "CDI",
-      "salaryMinBrut": 1867,
-      "salaryMaxBrut": 1867,
-      "salaryRaw": "Horaire de 12.31 Euros - reprise d'ancienneté+ primes + œuvres sociales",
-      "hours": "Temps partiel - 14H/semaine\nTravail en journée",
-      "description": "POSTE A POURVOIR DES QUE POSSIBLE \nLe (La) secrétaire administratif(ve) du Comité Social Économique dépend hiérarchiquement du secrétaire du CSE.\nSes tâches sont les suivantes :\n- Assure l'accueil physique et téléphonique du CSE\n- Gestion des œuvres sociales et l'information des droits des salariés\n- Distribution des cartes/chèques vacances et autres prestations\n- Gestion des inscriptions aux voyages, week-ends et d'autres activités \n- Gestion des locations (planning des réservations)\n- Recherche des partenaires afin d'en faire profiter les salariés de réductions (séjours, vacances, parc d'attraction )\n- Peut effectuer toutes démarches administratives à la demande de la secrétaire du CSE\n- tâches administratives afférentes au CSE\nDébutant(e accepté(e.\nPossibilité d'adapter le planning en fonction d'éventuelles contraintes.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VGYT",
-      "created": "24/11/2026"
-    },
-    {
       "externalId": "9072244",
       "title": "ASSISTANT DENTAIRE EN ALTERNANCE (H/F)",
       "company": "Entreprise non précisée",
@@ -292,24 +355,6 @@
       "description": "Nous recherchons pour l'un de nos coopérateurs un(e) Secrétaire Facturation Comptabilité afin d'intervenir au sein de l'un de nos établissements du médico social, situé à Osséja (66340).\n\nHoraires (négociables) : 9h - 12h30 & 13h30 - 17h\n\nVos missions :\n\nSous l'autorité de la direction et du chef de service, vous serez chargé(e) d'assurer la facturation des prestations, contrôler les paiements et relancer les impayés. Vous effectuerez la tenue et le contrôle des caisses de l'établissement. Vous réaliserez des travaux de comptabilité simple dans le respect des procédures de l'établissement. Vous travaillerez en lien avec le service des admissions Vous participerez au réunion de service. \n\n * Gérer la facturation des séjours patients\n * Editer et envoyer les factures séjours\n * Enregistrer et encaisser les règlements des séjours\n * Assurer le suivi des règlements et relancer les caisses, mutuelles et patients\n * Effectuer des rapprochements bancaires\n * Assurer le suivi et le règlement des notes de frais\n * Etablir des documents comptables simples\n * Assurer la gestion des caisses de l'établissement\n * Assurer la gestion de l'argent de poche des patients mineurs\n\nVous serez également ponctuellement amené(e) à effectuer divers travaux de secrétariat pour les autres services administratifs de la structure\n\nProfil recherché :\n\n * Diplôme de niveau 4 (bac ou équivalent) dans le domaine de la facturation/comptabilité.\n * Expérience en établissement de santé souhaitée\n * Vous êtes à l'aise avec l'outil informatique notamment Excel, vous avez une expérience avec un logiciel DPI (Dossier patient informatisé)\n * Discrétion, sens de l'organisation et de l'analyse, autonomie et rigueur sont les principales qualités et aptitudes demandées pour occuper ce poste\n\nPoste à pourvoir à compter du 01/12/2026 pour durée de 1 à 3 mois.\n\nPossibilité d'évolution en CDI.\n\nPossibilité de logement sur place et d'indemnités kilométriques sur forfait à la semaine.\n\nSalaire selon diplôme et ancienneté, sur base de la Convention 51",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QPZZ",
       "created": "19/11/2026"
-    },
-    {
-      "externalId": "216LKTQ",
-      "title": "Agent administratif / Agente administrative",
-      "company": "SARL MAILLOLES",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 2093,
-      "salaryMaxBrut": 2093,
-      "salaryRaw": "Horaire de 13.8 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Vous maîtrisez parfaitement le chinois et souhaitez mettre vos compétences linguistiques et administratives au service d'une entreprise tournée vers l'international ? Rejoignez notre entreprise pour assurer la liaison avec nos clients et partenaires basés à Shanghai et participer au suivi administratif et douanier des opérations commerciales.\n\nAu sein de l'entreprise, vous assurez l'interface administrative et commerciale entre l'entreprise et ses clients et partenaires chinois situés à Shanghai.\n\nÀ ce titre, vos missions seront les suivantes :\n- Assurer les échanges quotidiens avec les clients et partenaires chinois, principalement en langue mandarine\n- Assurer la traduction et la transmission des informations commerciales et administratives entre les interlocuteurs français et chinois.\n- Gérer le suivi administratif des commandes : réception, saisie, suivi et mise à jour des dossiers.\n- Assurer le suivi des expéditions et des flux de marchandises à destination de la Chine.\n- Participer à la préparation et au suivi des documents nécessaires aux opérations d'import-export.\n- Vérifier et assurer le suivi des documents douaniers et des formalités de dédouanement.\n- Coordonner les échanges avec les transporteurs, transitaires et prestataires logistiques.\n- Veiller au respect des délais et au bon déroulement des opérations.\n- Assurer le classement, l'archivage et la mise à jour des documents administratifs.\nProfil recherché\n\nVous justifiez d'une première expérience sur un poste administratif ou dans un environnement international.\n\nCompétences indispensables :\n- Maîtrise courante du chinois mandarin, à l'oral comme à l'écrit, indispensable pour échanger avec les interlocuteurs basés à Shanghai.\n- Connaissances des procédures douanières et des formalités liées à l'import-export.\n- Connaissance des documents de transport et des échanges internationaux.\n- Maîtrise des outils bureautiques (Word, Excel, messagerie électronique).\n\nQualités attendues :\n- Excellent sens de l'organisation et rigueur administrative.\n- Bon relationnel et aisance dans les échanges interculturels.\n- Autonomie, réactivité et capacité à gérer plusieurs dossiers simultanément.\n- Discrétion et respect de la confidentialité des échanges commerciaux.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216LKTQ",
-      "created": "16/11/2026"
     },
     {
       "externalId": "216MCFK",
