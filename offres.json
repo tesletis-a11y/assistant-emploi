@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:15:08.589Z",
+  "generatedAt": "2026-12-03T11:38:05.854Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 20,
+  "count": 19,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -109,6 +109,42 @@
       "created": "24/11/2026"
     },
     {
+      "externalId": "217FKSN",
+      "title": "Assistant administratif polyvalent (H/F)",
+      "company": "C.MULTISERV",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - LE SOLER",
+      "minutes": 35,
+      "distanceKm": 22,
+      "contract": "CDD - 3 Mois",
+      "salaryMinBrut": 1898,
+      "salaryMaxBrut": 1898,
+      "salaryRaw": "Mensuel de 1898.0 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "CDD de 3 mois (35 heures / semaine) à pourvoir.\nLes principales missions de ce poste sont : \n- Gestion administrative des dossiers clients (constitution des dossiers, suivi, développement et fidélisation)\n- Gestion de planning (sous logiciels informatiques)\n- Prise de rendez-vous et d'appels téléphoniques. (50% du temps de travail. Nombreux appels à traiter)\n- Maitrise des coûts d'intervention (savoir compter, rédiger et être force de propositions)\n- Négociation commerciale \n- Rédaction de compte-rendu (appétence pour la communication et la rédaction)\n\nVous appréciez le travail d'équipe, êtes une personne dynamique et réactive. \nVous avez le sens des responsabilités et du service rendu.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FKSN",
+      "created": "03/12/2026"
+    },
+    {
+      "externalId": "217FBNX",
+      "title": "Secrétaire Commercial(e) VN/VO (H/F)",
+      "company": "BRAWO",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Perpignan",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "salaryMinBrut": 1900,
+      "salaryMaxBrut": 2300,
+      "salaryRaw": "Mensuel de 1900.0 Euros à 2300.0 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Vos missions\n\nDans le cadre de son développement, notre client recherche un(e) Secrétaire Commercial(e) VN/VO en CDI.\n\nAu sein de la concession, vous assurez la gestion administrative des ventes de véhicules neufs et d'occasion, de la commande jusqu'à la livraison. Vous travaillez en étroite collaboration avec les équipes commerciales et les différents services de la concession.\n\nVos principales missions seront les suivantes :\n\n * Constituer et assurer le suivi des dossiers de vente VN/VO, de la commande jusqu'à la livraison des véhicules.\n * Vérifier la conformité des documents administratifs et garantir la bonne tenue des dossiers.\n * Assurer le suivi des commandes, des financements, des règlements et des reprises de véhicules.\n * Effectuer les démarches d'immatriculation et préparer les documents nécessaires à la livraison.\n * Suivre les stocks de véhicules et mettre à jour les outils informatiques.\n * Coordonner les échanges avec les équipes commerciales, l'atelier, la comptabilité, les organismes de financement et les constructeurs.\n * Participer au suivi des objectifs commerciaux, des primes et des différentes opérations commerciales.\n * Veiller à la satisfaction client en garantissant un suivi administratif rigoureux et efficace.\n\n\nProfil recherché\n\nIssu(e) d'une formation en gestion administrative, commerce ou assistanat, idéalement de niveau Bac à Bac+2, vous justifiez d'une expérience d'au moins 2 ans sur un poste administratif ou commercial.\n\nUne expérience en concession automobile, notamment dans la gestion administrative des ventes de véhicules neufs et d'occasion, serait particulièrement appréciée.\n\nCompétences et qualités recherchées :\n\n * Bonne maîtrise des outils informatiques et capacité à prendre en main les logiciels métiers.\n * Rigueur et organisation dans la gestion des dossiers administratifs.\n * Réactivité et capacité à gérer plusieurs tâches simultanément.\n * Sens des priorités et respect des délais.\n * Bon relationnel et goût du travail en équipe.\n * Sens du service client et souci du détail.\n\nLe permis B est obligatoire.\n\nInformations complémentaires : \n\n * Contrat : CDI à temps plein.\n * Environnement de travail : une concession à taille humaine, au sein d'un groupe automobile solide et reconnu.\n\n * Évolution professionnelle : des perspectives de mobilité et de développement des compétences au sein d'un réseau multimarques.\n * Avantages collaborateurs : tarifs préférentiels sur l'achat et l'entretien de véhicules ainsi que sur les pièces détachées.\n * Avantages complémentaires : accès aux dispositifs proposés par IRP Auto.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FBNX",
+      "created": "03/12/2026"
+    },
+    {
       "externalId": "9443336",
       "title": "Secrétaire Commercial et Administration des Ventes (H/F)",
       "company": "BRAWO",
@@ -154,24 +190,6 @@
       "description": "Walter Learning, organisme de formation en alternance, recherche (un)e secrétaire médicale pour une de ses entreprises partenaires.\n \n \n \nVos missions en entreprise :\n\n- Accueil physique et prise en charge des patients et des usagers\n- Accueil téléphonique pour prise de rendez-vous et planification des activités du service\n- Réalisation de synthèses de dossiers médicaux\n- Facturation et suivi administratif des dossiers\n- Coordination des opérations liées au parcours des patients ou des usagers\n \n \n \nVous devez être admis dans notre école pour pouvoir passer les entretiens avec ce partenaire.\n \n \n \nUne sélection des meilleurs profils uniquement lui sera présentée.Ce poste de secrétaire médical en alternance est ouvert à toute personne motivée, qui se reconnaitra dans le descriptif suivant :\n \n- Vous êtes titulaire d'un CAP, BEP ou niveau BAC \n- Vous êtes autonome polyvalent(e) et rigoureux(se) \n- Doté(e) d'un bon relationnel et d'une bonne écoute \n- Vous possédez une bonne orthographe \n- Vous êtes à l'aise ou avez envie de progresser avec les outils bureautiques",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/9434137",
       "created": "02/12/2026"
-    },
-    {
-      "externalId": "217CGKL",
-      "title": "Secrétaire administratif(ve) et comptable (H/F)",
-      "company": "SUD GEOTECHNIQUE",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Bompas",
-      "minutes": 54,
-      "distanceKm": 34,
-      "contract": "CDD - 6 Mois",
-      "salaryMinBrut": 1897,
-      "salaryMaxBrut": 1897,
-      "salaryRaw": "Mensuel de 1897.35 Euros",
-      "hours": "35H/semaine\nTravail en journée...",
-      "description": "Sud Géotechnique est un bureau d'études géotechniques composé de 7 collaborateurs, dont les bureaux sont situés à BOMPAS (66), à proximité de Perpignan. Nous réalisons des missions d'études géotechniques sur l'ensemble de la région Occitanie.\n\nDans le cadre de notre développement, nous recherchons un(e) secrétaire administratif(ve) et comptable, sous la responsabilité du directeur de l'entreprise.\n\nLe poste est principalement orienté vers des missions administratives et comptables, avec une partie technique liée à notre activité.\n\nVos missions\n1. Gestion administrative\n\nGestion du standard téléphonique et accueil des interlocuteurs.\nPréparation et traitement des dossiers d'appels d'offres.\nGestion administrative courante : courriers, mails, tableaux Excel, classement et archivage.\nÉlaboration et suivi des devis.\nEnregistrement et suivi des commandes clients.\nÉlaboration, mise à jour et suivi du planning des sondeurs.\nOrganisation et coordination des interventions sur le terrain en lien avec les équipes techniques.\nPlanification des interventions en fonction des commandes clients et des disponibilités des équipes.\nTransmission des informations aux équipes de terrain.\nPréparation des dossiers nécessaires aux interventions des sondeurs.\nSuivi des retours de terrain et des documents transmis par les équipes techniques.\n\n2. Gestion comptable\n\nRéception, traitement et suivi des factures clients et fournisseurs.\nSuivi des règlements.\nRelance des factures impayées.\n\n3. Assistance technique\n\nDépouillement et mise en forme des résultats d'études.\nParticipation à la rédaction de rapports d'études géotechniques G1 PGC (loi ELAN).\n\nProfil recherché\nNous recherchons une personne rigoureuse, organisée et polyvalente, capable de s'adapter à différentes missions et de gérer les priorités.\n\nCompétences et qualités attendues :\n\nBonne maîtrise des outils bureautiques, notamment Word et Excel.\nBonnes qualités rédactionnelles et bonne maîtrise de l'orthographe.\nSens de l'organisation et rigueur.\nAutonomie, réactivité et capacité d'adaptation.\nAisance relationnelle et sens de la communication.\n\nConditions du poste\nType de contrat : CDD.\nDurée du travail : 35 heures par semaine.\nLieu de travail : Bompas (66).\nPrise de poste : Dès que possible.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CGKL",
-      "created": "01/12/2026"
     },
     {
       "externalId": "216ZGJD",
@@ -253,21 +271,6 @@
       "created": "27/11/2026"
     },
     {
-      "externalId": "216XDZT",
-      "title": "Secrétaire administratif Automobile (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "hours": "39H/semaine\nTravail en journée",
-      "description": "Concession Auto \"Voiture sans Permis\" sur Perpignan recherche\n- Secrétaire administratif Automobile (H/F)\n\nVous aurez en charge :\n- Accueil Client Téléphonique et Physique\n- Organisation Atelier (Planning),\n- Facturation et Encaissements, (devis éventuel),\n\nRigueur, Autonomie, Responsabilité...\n\nExpérience souhaitée dans l'automobile\n\nPoste en CDI - 39 heures\nEchelon 5 mini - pour 35 heures : 1929€ mini selon echelon",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XDZT",
-      "created": "26/11/2026"
-    },
-    {
       "externalId": "216QPZZ",
       "title": "Secrétaire Facturation Comptabilité (H/F)",
       "company": "COOPEMPLOI",
@@ -335,21 +338,6 @@
       "description": "Vous travaillez seul(e) à votre poste, en autonomie, en lien à distance avec les responsables de l'entreprise.\n\nVos missions :\nRépondre au téléphone, filtrer et transférer les appels\nRécupérer et traiter le courrier\nUtiliser le logiciel interne pour établir les devis et les factures\nEffectuer le rapprochement bancaire\nRédiger des courriers\nAssurer les petites tâches administratives courantes\nÉchanger à distance avec les responsables (téléphone, email)\n\nLe profil :\nExpérience minimum en secrétariat exigée\nUne expérience dans les énergies renouvelables est un plus\nAutonomie, sens de l'organisation et rigueur\nAisance au téléphone et bonne expression écrite\nMaîtrise des outils bureautiques, aisance avec un logiciel de gestion\nNotions de comptabilité appréciées (rapprochement bancaire)\nDisponibilité rapide",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216DLSD",
       "created": "06/11/2026"
-    },
-    {
-      "externalId": "215CBKK",
-      "title": "Secrétaire de mairie",
-      "company": "MAIRIE",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - MOLITG LES BAINS",
-      "minutes": 18,
-      "distanceKm": 12,
-      "contract": "CDD - 5 Mois",
-      "hours": "Temps partiel - 18H/semaine\nTravail en journée",
-      "description": "Sous l'autorité directe de Monsieur le Maire, votre rôle est essentiel pour assurer la continuité du service public et l'accompagnement des administrés.\n\nVos missions principales :\nComptabilité : Suivi budgétaire, mandatement et gestion des recettes.\nAccueil : Accueil physique et téléphonique de la population.\nGestion administrative : Gestion des mails et de la correspondance administrative.\nService aux administrés : Réponse aux besoins et renseignements des habitants.\nÉtat civil : Gestion des actes de naissance, de mariage et de décès.\n\nPROFIL RECHERCHÉ\nCe poste exige une grande autonomie et une maîtrise immédiate des procédures administratives.\n\nCompétences et qualités requises :\nExpérience indispensable : Une expérience réussie sur un poste similaire est obligatoire. Le poste ne prévoit pas de période de formation métier.\nMaîtrise administrative : Excellente capacité rédactionnelle et gestion rigoureuse des dossiers.\nCompétences techniques : Maîtrise des outils bureautiques et, idéalement, des logiciels de gestion de mairie.\nSens du service public : Accueil bienveillant, discrétion absolue et sens de l'écoute auprès des administrés.\nPolyvalence : Capacité à passer de la gestion comptable à l'accueil du public avec efficacité.\n\nPrise de poste dès que possible / poste à mi-temps pouvant évoluer\nPoste de préférence sur les après-midi à négocier suivant profil",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215CBKK",
-      "created": "12/10/2026"
     }
   ]
 }
