@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:00:23.027Z",
+  "generatedAt": "2026-12-06T14:30:41.426Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 18,
+  "count": 17,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -38,24 +38,6 @@
       "description": "Rattaché(e) au Responsable ADV, vous assurez le suivi et le traitement des dossiers de litiges et de recouvrement, principalement pour notre clientèle française.\n\nEn lien avec différents interlocuteurs internes et externes (clients, transporteurs, assurances.), vous analysez les réclamations, identifiez les causes des litiges et contribuez à la mise en place de solutions adaptées.\n\nVos missions sont :\nAssurer le suivi des réclamations clients : constitution des dossiers, relances et retours aux clients.\nParticiper aux actions de recouvrement en tenant compte des spécificités clients.\nAnalyser la solvabilité des clients et assurer le suivi des créances.\nGérer les dossiers de réclamation/ litiges clients et contribuer à leur résolution.\nAssurer les échanges avec les partenaires commerciaux et logistiques.\nÉlaborer les reportings et indicateurs de suivi, puis les transmettre au manager.\nSuperviser les éventuels dossiers d'assurance.\n\nLes conditions de travail :\n\n- CDD saison\n- 39h hebdomadaires avec application de la Modulation en vigueur dans l'entreprise\n- Statut Agent de Maitrise\n- Travail en Open Space\n- Environnement dynamique et stimulant\n- Entreprise handi-accueillante\n\nEt si le talent que nous recherchons, c'était vous ?\n\nFormation en comptabilité, finance, gestion ou droit idéalement droit du transport (à partir de Bac+2)\nExpérience équivalente d'au moins 2 ans sur une fonction similaire - Une connaissance du secteur des fruits et légumes serait un plus.\n\nPrérequis techniques : Connaissance des procédures administratives client et des mécanismes de comptabilité client. Connaissances juridiques. Maitrise des outils bureautiques (Excel et ERP).\n\nAptitudes professionnelles : Excellentes compétences relationnelles, rigueur, esprit d'initiative et d'analyse, proactivité et travail d'équipe.\n\nLangues : Maîtrise de l'anglais professionnel - la maitrise de l'espagnol serait apprécié.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217BRNK",
       "created": "01/12/2026"
-    },
-    {
-      "externalId": "216CFTT",
-      "title": "Chargé de territoire (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Recouvrement / contentieux",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 2250,
-      "salaryMaxBrut": 2250,
-      "salaryRaw": "Annuel de 27000.0 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Basé au sein de la Direction de la Gestion Locative et de la proximité sous la responsabilité du responsable de bureau de proximité.\n\nLe/la chargé(e) de territoire a pour mission principale d'assurer sur un secteur donné la gestion technique courante du patrimoine, d'en apprécier l'état, de déclencher les travaux nécessaires, d'en suivre la réalisation dans le cadre d'un budget.\n\nIl/elle anime l'équipe de proximité (gardien et agent d'entretien et de surveillance) et supervise leur travail sur les aspects propreté, sécurité des immeubles et menues réparations.\nIl/elle est l'interlocuteur privilégié des locataires sur son territoire pour la gestion des demandes d'interventions techniques de l'entrée jusqu'à la sortie du logement ainsi que sur les problèmes courants.\nLe titulaire de ce poste est basé en bureau de proximité. Il ou elle  peut assurer des permanences en antenne décentralisée en fonction de la localisation du secteur qu'il gère.\nIl ou elle contribue à assurer la pérennité technique du patrimoine de l'organisme et à développer l'attractivité de l'offre de logement. \nPoste à la fois technique et de management qui implique de nombreux déplacements.\n\nNombreuses interactions :\n\n- En interne : les équipes de la proximité, les équipes d'accompagnement social ainsi que du développement et du patrimoine.\n- En externe : avec les prestataires de maintenance et les locataires.\n\nProfil\n\nSAVOIR-FAIRE\nConnaissance dans le secteur de la maintenance du bâtiment\nConnaissance des techniques de management\nConnaissance de la règlementation hlm\nConnaissance de la gestion budgétaire\nConnaissance du droit des contrats de locations\nComprendre les besoins et les attentes des locataires\nConnaitre les procédures d'accompagnement social\nMaitrise du pack office\n\nSAVOIR-ÊTRE\nCapacité à travailler en équipe\nÉcoute et diplomatie\nSens du contact et empathie\n\nPROFIL\nDe formation BAC +2/3 idéalement titulaire d'un BTS Bâtiment\nExpérience professionnelle souhaitée\nPermis B requis.\nAvantages\n\n13ème mois, participation de l'entreprise à la mutuelle, place de parking, prime vacances.\nOffres et prises en charge du CSE (Arbre et colis de Noël ; tickets piscine ; chèques vacances, participation aux frais de garde jeunes enfants 0-3 ans, participation sport - spectacle et aide aux vacances, location du chalet du CSE aux Angles).",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216CFTT",
-      "created": "05/11/2026"
     },
     {
       "externalId": "214YYCH",
