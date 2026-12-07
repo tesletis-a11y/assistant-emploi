@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:13:44.829Z",
+  "generatedAt": "2026-12-07T22:53:11.031Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 18,
+  "count": 17,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -216,21 +216,6 @@
       "hours": "37H/semaine\nTravail en journée",
       "description": "Nous recherchons pour notre cabinet médical privé un/une secrétaire médicale en CDD pour un remplacement congé maternité de 4 mois qui pourra être renouvelé.\nvos missions:\nAccueil physique des patients en respectant les procédures (identitovigilance,..) prise de RDV, gestion de planning\nGestion et suivi administratif du dossier patient,\nFrappe de compte rendu, Facturation, \nMaitrise de l'informatique, du fonctionnement des caisses de sécurité sociale et de mutuelle,..\n\nUne expérience en tant que secrétaire médicale est impérative.\nPrise de poste rapidement.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGJD",
-      "created": "30/11/2026"
-    },
-    {
-      "externalId": "216ZKNZ",
-      "title": "Secrétaire comptable Casse Automobile (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PIA",
-      "minutes": 53,
-      "distanceKm": 34,
-      "contract": "CDD - 2 Mois",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Une casse automobile située à Pia recherche un(e) secrétaire comptable expérimenté(e) dans le secteur automobile pour renforcer son équipe.\n\nVos missions :\nRattaché(e) à la direction, vous assurez la gestion administrative et comptable de l'entreprise :\nAccueil physique et téléphonique des clients et fournisseurs ;\nGestion des tâches administratives courantes et du courrier ;\nÉtablissement et suivi des devis, factures et règlements ;\nSaisie et suivi des opérations comptables ;\nSuivi des achats, des ventes et des dossiers fournisseurs ;\nClassement et archivage des documents administratifs et comptables ;\nSuivi administratif des dossiers liés à l'activité automobile.\n\nVotre profil :\nVous justifiez d'une expérience en secrétariat comptable ;\nVous avez impérativement une connaissance du secteur automobile (garage, concession, casse automobile ou pièces détachées) ;\nVous maîtrisez les outils bureautiques et êtes à l'aise avec les logiciels de gestion ;\nVous êtes rigoureux(se), organisé(e), polyvalent(e) et doté(e) d'un bon relationnel ;\nVous savez travailler en autonomie et gérer plusieurs tâches simultanément.\n\nConditions du poste :\n\nType de contrat : CDD remplacement\n\nDurée du travail : Temps plein\n\nLieu de travail : Pia (66)\n\nVous disposez d'une expérience en secrétariat comptable et connaissez le secteur automobile ? Rejoignez une entreprise à taille humaine !",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZKNZ",
       "created": "30/11/2026"
     },
     {
