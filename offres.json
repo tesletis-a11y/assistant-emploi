@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:53:13.752Z",
+  "generatedAt": "2026-12-07T17:13:44.829Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 17,
+  "count": 18,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -71,6 +71,39 @@
       "description": "Dans le cadre d'un remplacement nous recherchons un(e) Assistant (e) Paie et Administratif.\n\nSous la responsabilité directe du Responsable Paie et en collaboration avec une gestionnaire paie, vous aurez en charge les missions suivantes : \n\n * Enregistrement et transmission des arrêts (maladie, professionnels, accidents de travail/trajet) via DSN.\n * Traitement et saisie de dossiers de prévoyance.\n * Soutien à l'élaboration des Solde de tout compte.\n * Contrôle et validation Note de frais\n * Aide à la saisie d'éléments variable de paie\n * Enregistrement et saisie des justificatifs de transport\n * Support au Gestionnaire en place\n\nIssu(e) de formation en paie, comptable, social ou droit, vous bénéficiez d'une première expérience dans la gestion de la paie. \n\nVotre rigueur et votre aisance relationnelle seront vos principaux atouts pour réussir dans ces futures missions et vous épanouir au sein de notre équipe.\n\nDisponible, Réactif(ve), Curieux(se), vous savez gérer les priorités en planifiant les tâches à effectuer.\n\nAvoir le sens de la confidentialité est impératif.\n\nCe poste est fait pour vous !\n\nEt sinon, travailler chez MEDIPATH, c'est :\n\n * Des MEDI'PTIT DEJ \n * Des jeux concours \n * Une prime de participation & intéressement (selon CA) \n * Un plan épargne entreprise avec abondement de la société \n * Une mutuelle d'entreprise\n * Avantages CSE",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VJDL",
       "created": "24/11/2026"
+    },
+    {
+      "externalId": "217HVPM",
+      "title": "CHARGÉ(E) D'ACCUEIL ET D'ADMINISTRATION GÉNÉRALE (H/F)",
+      "company": "COMMUNAUTE DE COMMUNES DU VALLESPIR",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - CERET",
+      "minutes": 40,
+      "distanceKm": 25,
+      "contract": "CDD - 12 Mois",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "La Communauté de Communes du Vallespir recrute un(e) CHARGÉ(E) D'ACCUEIL ET D'ADMINISTRATION GÉNÉRALE (H/F) au sein de son siège administratif, situé à Céret.\nVéritable interlocuteur(trice) des usagers, des Elus et des agents, vous contribuez au bon fonctionnement administratif de la collectivité. Vous assurez des missions variées alliant accueil, gestion administrative, suivi des dossiers et organisation des instances communautaires.\nVOS MISSIONS AU QUOTIDIEN\nAu cœur de la vie de la collectivité, vous assurez un accueil de qualité auprès des usagers, les renseignez et les accompagnez dans leurs démarches. Vous prenez également en charge la gestion administrative quotidienne : traitement et \nsuivi des dossiers, rédaction de documents, gestion des commandes.\nVous participez activement au fonctionnement des instances communautaires en préparant les \nséances du Conseil Communautaire et des commissions, en rédigeant les délibérations et \nprocès-verbaux et en assurant le suivi et la transmission des actes administratifs.\nEnfin, vous contribuez à l'organisation des réunions et événements de la collectivité, ainsi qu'au classement et à l'archivage des documents. \nVous pourrez également apporter un soutien ponctuel aux autres services selon les besoins.\nA l'aise avec les outils bureautiques et la rédaction administrative, vous maîtrisez les techniques d'accueil, de \nsecrétariat et de suivi de dossiers. \nAutonome, discret(ète) et réactif(ve), vous savez vous adapter à différents interlocuteurs et appréciez le travail en transversalité.\nUne connaissance du fonctionnement des collectivités territoriales serait un plus.\n Contrat : Poste vacant - Catégorie C - Recrutement statutaire ou contractuel",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HVPM",
+      "created": "07/12/2026"
+    },
+    {
+      "externalId": "217HVPV",
+      "title": "Secrétaire e-commerce informatique smartphones (H/F)",
+      "company": "EXPOREXPORT",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "salaryMinBrut": 1897,
+      "salaryMaxBrut": 1897,
+      "salaryRaw": "Mensuel de 1897.35 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Vous effectuerez la préparation de commandes (sortie des bons de livraison et étiquettes transporteurs, récupération produits) + préparation de factures \nVous justifiez d'une expérience récente sur un poste similaire d'au moins 6 mois\nFormation de 2 mois\n\nVous serez amené(e) à faire également un peu de comptabilité basique.\n\nVous êtes titulaire du Permis B.\nHoraire : du Lundi au Vendredi de 8h à 12h et de 13h à 16h",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HVPV",
+      "created": "07/12/2026"
     },
     {
       "externalId": "217GNJR",
@@ -169,24 +202,6 @@
       "description": "Walter Learning, organisme de formation en alternance, recherche (un)e secrétaire médicale pour une de ses entreprises partenaires.\n \n \n \nVos missions en entreprise :\n\n- Accueil physique et prise en charge des patients et des usagers\n- Accueil téléphonique pour prise de rendez-vous et planification des activités du service\n- Réalisation de synthèses de dossiers médicaux\n- Facturation et suivi administratif des dossiers\n- Coordination des opérations liées au parcours des patients ou des usagers\n \n \n \nVous devez être admis dans notre école pour pouvoir passer les entretiens avec ce partenaire.\n \n \n \nUne sélection des meilleurs profils uniquement lui sera présentée.Ce poste de secrétaire médical en alternance est ouvert à toute personne motivée, qui se reconnaitra dans le descriptif suivant :\n \n- Vous êtes titulaire d'un CAP, BEP ou niveau BAC \n- Vous êtes autonome polyvalent(e) et rigoureux(se) \n- Doté(e) d'un bon relationnel et d'une bonne écoute \n- Vous possédez une bonne orthographe \n- Vous êtes à l'aise ou avez envie de progresser avec les outils bureautiques",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/9434137",
       "created": "02/12/2026"
-    },
-    {
-      "externalId": "217CGKL",
-      "title": "Secrétaire administratif(ve) et comptable (H/F)",
-      "company": "SUD GEOTECHNIQUE",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Bompas",
-      "minutes": 54,
-      "distanceKm": 34,
-      "contract": "CDD - 6 Mois",
-      "salaryMinBrut": 1897,
-      "salaryMaxBrut": 1897,
-      "salaryRaw": "Mensuel de 1897.35 Euros",
-      "hours": "35H/semaine\nTravail en journée...",
-      "description": "Sud Géotechnique est un bureau d'études géotechniques composé de 7 collaborateurs, dont les bureaux sont situés à BOMPAS (66), à proximité de Perpignan. Nous réalisons des missions d'études géotechniques sur l'ensemble de la région Occitanie.\n\nDans le cadre de notre développement, nous recherchons un(e) secrétaire administratif(ve) et comptable, sous la responsabilité du directeur de l'entreprise.\n\nLe poste est principalement orienté vers des missions administratives et comptables, avec une partie technique liée à notre activité.\n\nVos missions\n1. Gestion administrative\n\nGestion du standard téléphonique et accueil des interlocuteurs.\nPréparation et traitement des dossiers d'appels d'offres.\nGestion administrative courante : courriers, mails, tableaux Excel, classement et archivage.\nÉlaboration et suivi des devis.\nEnregistrement et suivi des commandes clients.\nÉlaboration, mise à jour et suivi du planning des sondeurs.\nOrganisation et coordination des interventions sur le terrain en lien avec les équipes techniques.\nPlanification des interventions en fonction des commandes clients et des disponibilités des équipes.\nTransmission des informations aux équipes de terrain.\nPréparation des dossiers nécessaires aux interventions des sondeurs.\nSuivi des retours de terrain et des documents transmis par les équipes techniques.\n\n2. Gestion comptable\n\nRéception, traitement et suivi des factures clients et fournisseurs.\nSuivi des règlements.\nRelance des factures impayées.\n\n3. Assistance technique\n\nDépouillement et mise en forme des résultats d'études.\nParticipation à la rédaction de rapports d'études géotechniques G1 PGC (loi ELAN).\n\nProfil recherché\nNous recherchons une personne rigoureuse, organisée et polyvalente, capable de s'adapter à différentes missions et de gérer les priorités.\n\nCompétences et qualités attendues :\n\nBonne maîtrise des outils bureautiques, notamment Word et Excel.\nBonnes qualités rédactionnelles et bonne maîtrise de l'orthographe.\nSens de l'organisation et rigueur.\nAutonomie, réactivité et capacité d'adaptation.\nAisance relationnelle et sens de la communication.\n\nConditions du poste\nType de contrat : CDD.\nDurée du travail : 35 heures par semaine.\nLieu de travail : Bompas (66).\nPrise de poste : Dès que possible.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CGKL",
-      "created": "01/12/2026"
     },
     {
       "externalId": "216ZGJD",
