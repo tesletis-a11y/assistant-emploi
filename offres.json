@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:52:38.877Z",
+  "generatedAt": "2026-12-08T21:23:20.673Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 21,
+  "count": 20,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -155,24 +155,6 @@
       "description": "Vous rêvez d'intégrer une entreprise en plein développement à la pointe du diagnostic et de la technique ?\n\nVous êtes à la recherche de nouveaux challenges et avez envie de participer à une mission de santé publique ?\n\nAu sein d'un cabinet médical d'anatomie et cytologies pathologiques, vos principales missions seront d'accueillir, renseigner, intégrer et traiter les dossiers des patients :\n\n * Identifier les dossiers des patients\n * Saisir les bons d'examen dans notre logiciel métier\n * Accueil physique et téléphonique\n * Mettre sous plis les compte rendu\n * Gérer les courriers\n * Gérer l'archivage\n\n\nVous êtes en lien avec vos collègues secrétaires, les techniciens, les coursiers et les animateurs/responsables de pôle et médecins.\n\nUne vidéo de l'une de nos secrétaires sera toujours plus parlante qu'une annonce, suivez ce lien: https://www.youtube.com/watch?v=4BfqIYgSV0o <https://www.youtube.com/watch?v=4BfqIYgSV0o> :)\n\nVous avez avez envie de participer à une mission de santé publique.\n\nVous êtes à l'aise avec l'informatique.\n\n\nEt sinon, travailler chez MEDIPATH, c'est :\n\n * Des MEDI'PTIT DEJ \n * Des jeux concours \n * Une prime de fin d'année \n * Une prime de participation & intéressement (selon CA) \n * Un plan épargne entreprise avec abondement de la société \n * Avantages CSE",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GNJR",
       "created": "04/12/2026"
-    },
-    {
-      "externalId": "217GBZZ",
-      "title": "ASSISTANT ADMINISTRATIF AUTOMOBILE (H/F)",
-      "company": "ADEQUAT INTERIM",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "Intérim - 12 Mois",
-      "salaryMinBrut": 1897,
-      "salaryMaxBrut": 2250,
-      "salaryRaw": "Mensuel de 1897.35 Euros à 2250.0 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Notre agence Adéquat de PERPIGNAN recrute des nouveaux talents : Assistant administratif polyvalent (F/H) dans le secteur de l'automobile.\n\nVos missions :\n\nFaire les relances clients,\nPréparation et gestion de dossier\nGestion de la facturation\nVous travaillerez sur EXCEL\n\nVotre profil :\n- Niveau BAC +2\n- Une première expérience dans l'automobile serait un plus.\n\nVotre rémunération et vos avantages :\n- Taux horaire fixe + 10% de fin de mission + 10% de congés payés\n- Primes collective et/ou individuelle + participation aux bénéfices + CET 5%\n- Acompte de paye à la semaine si besoin,\n- Possibilité d'intégration rapide, de formation et d'évolution,\n- Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement).\n\nPour toutes questions, vous pouvez nous joindre au ## ## ## ## ## .\n\nRejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 35 ans !\n\nAdéquat, Simplement pour vous !",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GBZZ",
-      "created": "03/12/2026"
     },
     {
       "externalId": "217FBNX",
