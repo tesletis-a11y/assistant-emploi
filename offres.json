@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:53:11.031Z",
+  "generatedAt": "2026-12-08T16:52:38.877Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 17,
+  "count": 21,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -58,6 +58,24 @@
       "created": "08/10/2026"
     },
     {
+      "externalId": "217JWPB",
+      "title": "Chargé de développement CEE et gestionnaire administratif (H/F)",
+      "company": "MDH PERFORMANCE",
+      "source": "France Travail",
+      "profil": "Gestion administrative",
+      "location": "66 - BANYULS DELS ASPRES",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDD - 12 Mois",
+      "salaryMinBrut": 1897,
+      "salaryMaxBrut": 1897,
+      "salaryRaw": "Horaire de 12.51 Euros - selon la grille légale de l'alternance",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "***Le poste proposé est en contrat d'alternance (Contrat d'apprentissage ou de Professionnalisation)***\nMDH Performance est une entreprise de rénovation énergétique installée à Banyuls-dels-Aspres, au sud de Perpignan spécialisée dans les installations photovoltaïques, les pompes à chaleur et les travaux d'isolation thermique.\nVos missions\nRattaché(e) à la direction, vous intervenez sur deux volets complémentaires.\n-Développement CEE\n-    Identifier les fiches d'opérations standardisées les plus porteuses pour l'entreprise et chiffrer leur valorisation (kWh cumac, primes)\n-    Suivre les évolutions réglementaires (arrêtés, fiches, coups de pouce, barèmes MaPrimeRénov') et rédiger des notes de synthèse pour la direction et les équipes commerciales\n-    Participer à la relation avec nos partenaires : obligés et délégataires CEE, mandataires, apporteurs d'affaires\n-    Contribuer à la construction de nouvelles offres et des outils d'aide à la vente (simulateurs de primes, argumentaires)\n-Gestion administrative MaPrimeRénov' et CEE\n-    Monter les dossiers d'aides de bout en bout : devis, factures, attestations sur l'honneur, cadres de contribution, justificatifs clients\n-    Contrôler la conformité et la cohérence des pièces avant dépôt (dates, montants, mentions obligatoires, critères techniques)\n-    Déposer et suivre les dossiers sur les plateformes des délégataires et de l'Anah, jusqu'au versement des primes\n-    Répondre aux demandes de compléments et aux contrôles, relancer les interlocuteurs\n-    Tenir à jour les tableaux de suivi (dossiers en cours, délais, encaissements attendus)\n-    Informer les clients de l'avancement de leur dossier\n\nProfil recherché\n-    Vous préparez un diplôme de niveau Bac+3 à Bac+5 (Licence, Licence professionnelle, Bachelor, Master) en gestion, droit, commerce, énergie ou environnement\n-    Vous faites preuve de rigueur et d'attention au détail. Un dossier d'aide se joue souvent sur une date ou une mention.\n-    Vous êtes à l'aise avec les chiffres, Excel ou Google Sheets et les plateformes en ligne\n-    Vous avez un bon relationnel et une expression écrite soignée\n-    Vous aimez comprendre un texte réglementaire et le traduire en actions concrètes\n-    Une première expérience ou un intérêt marqué pour la rénovation énergétique est un plus. Nous vous formons aux dispositifs.\n-    Contrat : apprentissage ou professionnalisation, durée alignée sur votre formation\n-    Lieu : Banyuls-dels-Aspres (66300), poste en présentiel\n-    Rythme : selon le calendrier de votre école\n-    Démarrage : dès que possible\n\n***Pour postuler :Envoyez  par mail votre CV, quelques lignes de motivation et le calendrier de votre formation  , avec pour objet « Alternance CEE / MPR ».Les candidatures sont étudiées dès réception.\"***",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JWPB",
+      "created": "08/12/2026"
+    },
+    {
       "externalId": "216VJDL",
       "title": "Assistant (e) Paie et Administratif (H/F)",
       "company": "MEDIPATH",
@@ -71,6 +89,24 @@
       "description": "Dans le cadre d'un remplacement nous recherchons un(e) Assistant (e) Paie et Administratif.\n\nSous la responsabilité directe du Responsable Paie et en collaboration avec une gestionnaire paie, vous aurez en charge les missions suivantes : \n\n * Enregistrement et transmission des arrêts (maladie, professionnels, accidents de travail/trajet) via DSN.\n * Traitement et saisie de dossiers de prévoyance.\n * Soutien à l'élaboration des Solde de tout compte.\n * Contrôle et validation Note de frais\n * Aide à la saisie d'éléments variable de paie\n * Enregistrement et saisie des justificatifs de transport\n * Support au Gestionnaire en place\n\nIssu(e) de formation en paie, comptable, social ou droit, vous bénéficiez d'une première expérience dans la gestion de la paie. \n\nVotre rigueur et votre aisance relationnelle seront vos principaux atouts pour réussir dans ces futures missions et vous épanouir au sein de notre équipe.\n\nDisponible, Réactif(ve), Curieux(se), vous savez gérer les priorités en planifiant les tâches à effectuer.\n\nAvoir le sens de la confidentialité est impératif.\n\nCe poste est fait pour vous !\n\nEt sinon, travailler chez MEDIPATH, c'est :\n\n * Des MEDI'PTIT DEJ \n * Des jeux concours \n * Une prime de participation & intéressement (selon CA) \n * Un plan épargne entreprise avec abondement de la société \n * Une mutuelle d'entreprise\n * Avantages CSE",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VJDL",
       "created": "24/11/2026"
+    },
+    {
+      "externalId": "217KSJW",
+      "title": "ASSISTANT ADMINISTRATIF H/F (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "salaryMinBrut": 2100,
+      "salaryMaxBrut": 2800,
+      "salaryRaw": "Mensuel de 2100.0 Euros à 2800.0 Euros",
+      "hours": "35H/semaine\nTravail en journée...",
+      "description": "Dans notre métier, la diversité des missions est forte.\nDans notre quotidien, au contact des véhicules et des clients, aucune journée ne se ressemble.\nAu comptoir, vous participez activement à la gestion administrative et commerciale de l'agence.\n\nVos missions : \n\nRattaché(e) à la Direction, vos responsabilités s'articulent autour de la gestion commerciale opérationnelle et de l'appui administratif :\n\n- Administration des ventes & Suivi commercial : Élaboration, envoi et relance des devis ; saisie, suivi et traitement des commandes clients jusqu'à la livraison/facturation.\n\n- Relation & Suivi clients : Accueil téléphonique et physique, renseignement des clients, gestion des réclamations et suivi de la satisfaction au quotidien.\n\n- Gestion des imprévus & Coordination : Résolution rapide des aléas opérationnels (délais, litiges, urgences clients) et interface directe entre les clients, les équipes internes et les fournisseurs.\n\n- Appui à la Direction : Soutien administratif ponctuel auprès des dirigeants (préparation de dossiers, rédaction de courriers, mise à jour de tableaux de bord commerciaux et suivi d'indicateurs).\n\nVotre profil :\n\n- De formation Bac+2 à Bac+3 (Gestion PME/PMI, Commerce, Négociation et Digitalisation de la Relation Client ou équivalent), vous justifiez d'une solide expérience sur un poste d'Assistant(e) Commercial(e) au sein d'une PME, où vous avez développé une approche très opérationnelle du métier.\n\n- Vous maîtrisez les outils bureautiques (Pack Office, notamment Excel) ainsi que les logiciels de gestion commerciale / ERP.\n\nVous êtes :- Autonome et force de proposition : Vous savez prendre des initiatives, anticiper les besoins et gérer vos dossiers en toute indépendance sans attendre de directives constantes.\n\n- Opérationnel(le) et réactif(ve) : Habitué(e) au rythme d'une PME, vous savez gérer les priorités et trouver rapidement des solutions face aux imprévus du quotidien.\n\n- Polyvalent(e) et organisé(e) : Vous passez avec aisance du suivi d'un dossier client à une tâche d'appui administratif pour la direction, sans perdre en rigueur.\n\n- Doté(e) d'un excellent relationnel : À l'aise au téléphone comme à l'écrit, vous avez le sens du service client et appréciez le travail en équipe de proximité.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217KSJW",
+      "created": "08/12/2026"
     },
     {
       "externalId": "217HVPM",
@@ -134,7 +170,7 @@
       "salaryMaxBrut": 2250,
       "salaryRaw": "Mensuel de 1897.35 Euros à 2250.0 Euros",
       "hours": "35H/semaine\nTravail en journée",
-      "description": "Notre agence Adéquat de PERPIGNAN recrute des nouveaux talents : Assistant administratif polyvalent (F/H) dans le secteur de l'automobile.\n\nVos missions :\n\nFaire les relances clients,\nPréparation et gestion de dossier\nGestion de la facturation\nVous travaillerez sur EXCEL\n\nVotre profil :\n- Niveau BAC +2\n- Une première expérience dans l'automobile serait un plus.\n\nVotre rémunération et vos avantages :\n- Taux horaire fixe + 10% de fin de mission + 10% de congés payés\n- Primes collective et/ou individuelle + participation aux bénéfices + CET 5%\n- Acompte de paye à la semaine si besoin,\n- Possibilité d'intégration rapide, de formation et d'évolution,\n- Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement).\n\nRejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 35 ans !\n\nAdéquat, Simplement pour vous !",
+      "description": "Notre agence Adéquat de PERPIGNAN recrute des nouveaux talents : Assistant administratif polyvalent (F/H) dans le secteur de l'automobile.\n\nVos missions :\n\nFaire les relances clients,\nPréparation et gestion de dossier\nGestion de la facturation\nVous travaillerez sur EXCEL\n\nVotre profil :\n- Niveau BAC +2\n- Une première expérience dans l'automobile serait un plus.\n\nVotre rémunération et vos avantages :\n- Taux horaire fixe + 10% de fin de mission + 10% de congés payés\n- Primes collective et/ou individuelle + participation aux bénéfices + CET 5%\n- Acompte de paye à la semaine si besoin,\n- Possibilité d'intégration rapide, de formation et d'évolution,\n- Bénéficiez d'aides et de services dédiés (mutuelle, logement, garde enfant, déplacement).\n\nPour toutes questions, vous pouvez nous joindre au ## ## ## ## ## .\n\nRejoignez le groupe Adéquat, l'acteur le plus dynamique du secteur de l'emploi depuis 35 ans !\n\nAdéquat, Simplement pour vous !",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GBZZ",
       "created": "03/12/2026"
     },
@@ -219,6 +255,21 @@
       "created": "30/11/2026"
     },
     {
+      "externalId": "216ZKNZ",
+      "title": "Secrétaire comptable Casse Automobile (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PIA",
+      "minutes": 53,
+      "distanceKm": 34,
+      "contract": "CDD - 2 Mois",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Une casse automobile située à Pia recherche un(e) secrétaire comptable expérimenté(e) dans le secteur automobile pour renforcer son équipe.\n\nVos missions :\nRattaché(e) à la direction, vous assurez la gestion administrative et comptable de l'entreprise :\nAccueil physique et téléphonique des clients et fournisseurs ;\nGestion des tâches administratives courantes et du courrier ;\nÉtablissement et suivi des devis, factures et règlements ;\nSaisie et suivi des opérations comptables ;\nSuivi des achats, des ventes et des dossiers fournisseurs ;\nClassement et archivage des documents administratifs et comptables ;\nSuivi administratif des dossiers liés à l'activité automobile.\n\nVotre profil :\nVous justifiez d'une expérience en secrétariat comptable ;\nVous avez impérativement une connaissance du secteur automobile (garage, concession, casse automobile ou pièces détachées) ;\nVous maîtrisez les outils bureautiques et êtes à l'aise avec les logiciels de gestion ;\nVous êtes rigoureux(se), organisé(e), polyvalent(e) et doté(e) d'un bon relationnel ;\nVous savez travailler en autonomie et gérer plusieurs tâches simultanément.\n\nConditions du poste :\n\nType de contrat : CDD remplacement\n\nDurée du travail : Temps plein\n\nLieu de travail : Pia (66)\n\nVous disposez d'une expérience en secrétariat comptable et connaissez le secteur automobile ? Rejoignez une entreprise à taille humaine !",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZKNZ",
+      "created": "30/11/2026"
+    },
+    {
       "externalId": "9287385",
       "title": "Chef.fe de service Scolarité centrale (H/F)",
       "company": "Université de Perpignan Via Domitia",
@@ -248,6 +299,21 @@
       "description": "La CERMAT : Négoce en matériaux de construction et réalisation de travaux de couverture et maçonnerie pierre.\nsituée à ESTAVAR 66800 recherche son CDI temps complet du lundi au vendredi 8H -12H 14H - 17H\n\nVous devez impérativement avoir les compétences ci-dessous avec 1 an d'expérience :\nAccueil physique et téléphonique des clients : Recevoir et orienter des clients/fournisseurs.\nVente comptoir : Encaissement client : CB / CHQ / ESP\nGérer le standard téléphonique : Traiter les appels et messages.\nGérer Messagerie Mail et traiter les mails.\nTraiter et suivre les commandes.\nEnregistrer courriers, factures en réception.\nSaisir devis/facture clients.\nRemplir les bons d'enlèvement/livraison matériel.\nGérer Agenda.\nClassement / Archives.\nConnaissance informatique nécessaire (emails, rédaction de devis suivant les\ndirectives).\nTravaux informatiques sur Word, Excel.\n\nVous avez un profil qui est en capacité à travailler en équipe nécessaire et conseil extérieur.\nBon relationnel et sens du service, Polyvalence.\nAisance en espagnol, expérience dans la vente ou le BTP serait un plus.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216YDWR",
       "created": "27/11/2026"
+    },
+    {
+      "externalId": "216XDZT",
+      "title": "Secrétaire administratif Automobile (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "hours": "39H/semaine\nTravail en journée",
+      "description": "Concession Auto \"Voiture sans Permis\" sur Perpignan recherche\n- Secrétaire administratif Automobile (H/F)\n\nVous aurez en charge :\n- Accueil Client Téléphonique et Physique\n- Organisation Atelier (Planning),\n- Facturation et Encaissements, (devis éventuel),\n\nRigueur, Autonomie, Responsabilité...\n\nExpérience souhaitée dans l'automobile\n\nPoste en CDI - 39 heures\nEchelon 5 mini - pour 35 heures : 1929€ mini selon echelon",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XDZT",
+      "created": "26/11/2026"
     },
     {
       "externalId": "216QPZZ",
