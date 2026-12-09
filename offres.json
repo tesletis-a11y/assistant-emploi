@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:23:20.673Z",
+  "generatedAt": "2026-12-09T19:05:52.011Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 20,
+  "count": 18,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -91,24 +91,6 @@
       "created": "24/11/2026"
     },
     {
-      "externalId": "217KSJW",
-      "title": "ASSISTANT ADMINISTRATIF H/F (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 2100,
-      "salaryMaxBrut": 2800,
-      "salaryRaw": "Mensuel de 2100.0 Euros à 2800.0 Euros",
-      "hours": "35H/semaine\nTravail en journée...",
-      "description": "Dans notre métier, la diversité des missions est forte.\nDans notre quotidien, au contact des véhicules et des clients, aucune journée ne se ressemble.\nAu comptoir, vous participez activement à la gestion administrative et commerciale de l'agence.\n\nVos missions : \n\nRattaché(e) à la Direction, vos responsabilités s'articulent autour de la gestion commerciale opérationnelle et de l'appui administratif :\n\n- Administration des ventes & Suivi commercial : Élaboration, envoi et relance des devis ; saisie, suivi et traitement des commandes clients jusqu'à la livraison/facturation.\n\n- Relation & Suivi clients : Accueil téléphonique et physique, renseignement des clients, gestion des réclamations et suivi de la satisfaction au quotidien.\n\n- Gestion des imprévus & Coordination : Résolution rapide des aléas opérationnels (délais, litiges, urgences clients) et interface directe entre les clients, les équipes internes et les fournisseurs.\n\n- Appui à la Direction : Soutien administratif ponctuel auprès des dirigeants (préparation de dossiers, rédaction de courriers, mise à jour de tableaux de bord commerciaux et suivi d'indicateurs).\n\nVotre profil :\n\n- De formation Bac+2 à Bac+3 (Gestion PME/PMI, Commerce, Négociation et Digitalisation de la Relation Client ou équivalent), vous justifiez d'une solide expérience sur un poste d'Assistant(e) Commercial(e) au sein d'une PME, où vous avez développé une approche très opérationnelle du métier.\n\n- Vous maîtrisez les outils bureautiques (Pack Office, notamment Excel) ainsi que les logiciels de gestion commerciale / ERP.\n\nVous êtes :- Autonome et force de proposition : Vous savez prendre des initiatives, anticiper les besoins et gérer vos dossiers en toute indépendance sans attendre de directives constantes.\n\n- Opérationnel(le) et réactif(ve) : Habitué(e) au rythme d'une PME, vous savez gérer les priorités et trouver rapidement des solutions face aux imprévus du quotidien.\n\n- Polyvalent(e) et organisé(e) : Vous passez avec aisance du suivi d'un dossier client à une tâche d'appui administratif pour la direction, sans perdre en rigueur.\n\n- Doté(e) d'un excellent relationnel : À l'aise au téléphone comme à l'écrit, vous avez le sens du service client et appréciez le travail en équipe de proximité.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217KSJW",
-      "created": "08/12/2026"
-    },
-    {
       "externalId": "217HVPM",
       "title": "CHARGÉ(E) D'ACCUEIL ET D'ADMINISTRATION GÉNÉRALE (H/F)",
       "company": "COMMUNAUTE DE COMMUNES DU VALLESPIR",
@@ -121,24 +103,6 @@
       "hours": "35H/semaine\nTravail en journée",
       "description": "La Communauté de Communes du Vallespir recrute un(e) CHARGÉ(E) D'ACCUEIL ET D'ADMINISTRATION GÉNÉRALE (H/F) au sein de son siège administratif, situé à Céret.\nVéritable interlocuteur(trice) des usagers, des Elus et des agents, vous contribuez au bon fonctionnement administratif de la collectivité. Vous assurez des missions variées alliant accueil, gestion administrative, suivi des dossiers et organisation des instances communautaires.\nVOS MISSIONS AU QUOTIDIEN\nAu cœur de la vie de la collectivité, vous assurez un accueil de qualité auprès des usagers, les renseignez et les accompagnez dans leurs démarches. Vous prenez également en charge la gestion administrative quotidienne : traitement et \nsuivi des dossiers, rédaction de documents, gestion des commandes.\nVous participez activement au fonctionnement des instances communautaires en préparant les \nséances du Conseil Communautaire et des commissions, en rédigeant les délibérations et \nprocès-verbaux et en assurant le suivi et la transmission des actes administratifs.\nEnfin, vous contribuez à l'organisation des réunions et événements de la collectivité, ainsi qu'au classement et à l'archivage des documents. \nVous pourrez également apporter un soutien ponctuel aux autres services selon les besoins.\nA l'aise avec les outils bureautiques et la rédaction administrative, vous maîtrisez les techniques d'accueil, de \nsecrétariat et de suivi de dossiers. \nAutonome, discret(ète) et réactif(ve), vous savez vous adapter à différents interlocuteurs et appréciez le travail en transversalité.\nUne connaissance du fonctionnement des collectivités territoriales serait un plus.\n Contrat : Poste vacant - Catégorie C - Recrutement statutaire ou contractuel",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HVPM",
-      "created": "07/12/2026"
-    },
-    {
-      "externalId": "217HVPV",
-      "title": "Secrétaire e-commerce informatique smartphones (H/F)",
-      "company": "EXPOREXPORT",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 1897,
-      "salaryMaxBrut": 1897,
-      "salaryRaw": "Mensuel de 1897.35 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Vous effectuerez la préparation de commandes (sortie des bons de livraison et étiquettes transporteurs, récupération produits) + préparation de factures \nVous justifiez d'une expérience récente sur un poste similaire d'au moins 6 mois\nFormation de 2 mois\n\nVous serez amené(e) à faire également un peu de comptabilité basique.\n\nVous êtes titulaire du Permis B.\nHoraire : du Lundi au Vendredi de 8h à 12h et de 13h à 16h",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217HVPV",
       "created": "07/12/2026"
     },
     {
