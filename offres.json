@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:07:07.391Z",
+  "generatedAt": "2026-12-10T20:59:36.329Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 18,
+  "count": 17,
   "offres": [
     {
       "externalId": "217BRNK",
@@ -89,6 +89,24 @@
       "description": "Dans le cadre d'un remplacement nous recherchons un(e) Assistant (e) Paie et Administratif.\n\nSous la responsabilité directe du Responsable Paie et en collaboration avec une gestionnaire paie, vous aurez en charge les missions suivantes : \n\n * Enregistrement et transmission des arrêts (maladie, professionnels, accidents de travail/trajet) via DSN.\n * Traitement et saisie de dossiers de prévoyance.\n * Soutien à l'élaboration des Solde de tout compte.\n * Contrôle et validation Note de frais\n * Aide à la saisie d'éléments variable de paie\n * Enregistrement et saisie des justificatifs de transport\n * Support au Gestionnaire en place\n\nIssu(e) de formation en paie, comptable, social ou droit, vous bénéficiez d'une première expérience dans la gestion de la paie. \n\nVotre rigueur et votre aisance relationnelle seront vos principaux atouts pour réussir dans ces futures missions et vous épanouir au sein de notre équipe.\n\nDisponible, Réactif(ve), Curieux(se), vous savez gérer les priorités en planifiant les tâches à effectuer.\n\nAvoir le sens de la confidentialité est impératif.\n\nCe poste est fait pour vous !\n\nEt sinon, travailler chez MEDIPATH, c'est :\n\n * Des MEDI'PTIT DEJ \n * Des jeux concours \n * Une prime de participation & intéressement (selon CA) \n * Un plan épargne entreprise avec abondement de la société \n * Une mutuelle d'entreprise\n * Avantages CSE",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216VJDL",
       "created": "24/11/2026"
+    },
+    {
+      "externalId": "217MJVX",
+      "title": "Assistant administratif et commercial (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN - Marché Saint Charles",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "salaryMinBrut": 2275,
+      "salaryMaxBrut": 2275,
+      "salaryRaw": "Horaire de 15.0 Euros - à voir en fonction de l'expérience",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Acteur spécialisé dans l'import-export de fruits et légumes, notre société souhaite accueillir un(e) assistant(e) commercial(e) et administratif(ve) afin d'accompagner son développement et de contribuer au bon fonctionnement de ses activités quotidiennes.\nNous recherchons une personne impliquée, dynamique et polyvalente, qui apprécie le travail en équipe et sait faire preuve d'initiative.\nVotre rôle au quotidien:\nVéritable relais entre les différents partenaires de l'entreprise, vous occuperez une fonction essentielle dans la coordination de nos opérations commerciales et logistiques.\nVos principales responsabilités seront :\n- Gestion commerciale : assurer le suivi administratif des ventes, enregistrer et suivre les commandes, accompagner l'équipe commerciale dans ses activités.\n- Relation clients : être l'interlocuteur privilégié des clients pour le suivi de leurs dossiers, répondre à leurs demandes et participer à la résolution des éventuels litiges.\n- Coordination logistique : organiser les transports en lien avec les fournisseurs, transporteurs et clients, tout en veillant au bon déroulement des livraisons.\n- Gestion administrative logistique : préparer, vérifier et assurer le suivi des documents nécessaires aux expéditions (bons de livraison, CMR et autres documents de transport).\nVous êtes reconnu(e) pour :\n- Votre sens de l'organisation et votre rigueur.\n- Votre réactivité et votre capacité à gérer les imprévus.\n- Votre aisance relationnelle et votre esprit d'équipe.\n- Votre autonomie et votre sens des responsabilités.\n- Votre capacité à gérer plusieurs missions en parallèle.\n\nUne première expérience dans le commerce, le transport, la logistique ou le secteur des fruits et légumes demandée.\nLa connaissance du logiciel NextStation serait également appréciée\nNous serons ravis de découvrir votre candidature !\nHoraires : du lundi au vendredi, 13h à 20h, et quelques samedis dans l'année\n\nPrise de poste janvier 2027",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MJVX",
+      "created": "10/12/2026"
     },
     {
       "externalId": "217HVPM",
@@ -186,21 +204,6 @@
       "created": "02/12/2026"
     },
     {
-      "externalId": "216ZGJD",
-      "title": "Secrétaire médicale (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDD - 4 Mois",
-      "hours": "37H/semaine\nTravail en journée",
-      "description": "Nous recherchons pour notre cabinet médical privé un/une secrétaire médicale en CDD pour un remplacement congé maternité de 4 mois qui pourra être renouvelé.\nvos missions:\nAccueil physique des patients en respectant les procédures (identitovigilance,..) prise de RDV, gestion de planning\nGestion et suivi administratif du dossier patient,\nFrappe de compte rendu, Facturation, \nMaitrise de l'informatique, du fonctionnement des caisses de sécurité sociale et de mutuelle,..\n\nUne expérience en tant que secrétaire médicale est impérative.\nPrise de poste rapidement.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZGJD",
-      "created": "30/11/2026"
-    },
-    {
       "externalId": "216ZKNZ",
       "title": "Secrétaire comptable Casse Automobile (H/F)",
       "company": "Entreprise non précisée",
@@ -260,24 +263,6 @@
       "description": "Concession Auto \"Voiture sans Permis\" sur Perpignan recherche\n- Secrétaire administratif Automobile (H/F)\n\nVous aurez en charge :\n- Accueil Client Téléphonique et Physique\n- Organisation Atelier (Planning),\n- Facturation et Encaissements, (devis éventuel),\n\nRigueur, Autonomie, Responsabilité...\n\nExpérience souhaitée dans l'automobile\n\nPoste en CDI - 39 heures\nEchelon 5 mini - pour 35 heures : 1929€ mini selon echelon",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XDZT",
       "created": "26/11/2026"
-    },
-    {
-      "externalId": "216QPZZ",
-      "title": "Secrétaire Facturation Comptabilité (H/F)",
-      "company": "COOPEMPLOI",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Osséja",
-      "minutes": 82,
-      "distanceKm": 52,
-      "contract": "Intérim - 1 Mois",
-      "salaryMinBrut": 1867,
-      "salaryMaxBrut": 1941,
-      "salaryRaw": "Horaire de 12.31 Euros à 12.8 Euros",
-      "hours": "Temps partiel - 28H/semaine\nTravail en journée",
-      "description": "Nous recherchons pour l'un de nos coopérateurs un(e) Secrétaire Facturation Comptabilité afin d'intervenir au sein de l'un de nos établissements du médico social, situé à Osséja (66340).\n\nHoraires (négociables) : 9h - 12h30 & 13h30 - 17h\n\nVos missions :\n\nSous l'autorité de la direction et du chef de service, vous serez chargé(e) d'assurer la facturation des prestations, contrôler les paiements et relancer les impayés. Vous effectuerez la tenue et le contrôle des caisses de l'établissement. Vous réaliserez des travaux de comptabilité simple dans le respect des procédures de l'établissement. Vous travaillerez en lien avec le service des admissions Vous participerez au réunion de service. \n\n * Gérer la facturation des séjours patients\n * Editer et envoyer les factures séjours\n * Enregistrer et encaisser les règlements des séjours\n * Assurer le suivi des règlements et relancer les caisses, mutuelles et patients\n * Effectuer des rapprochements bancaires\n * Assurer le suivi et le règlement des notes de frais\n * Etablir des documents comptables simples\n * Assurer la gestion des caisses de l'établissement\n * Assurer la gestion de l'argent de poche des patients mineurs\n\nVous serez également ponctuellement amené(e) à effectuer divers travaux de secrétariat pour les autres services administratifs de la structure\n\nProfil recherché :\n\n * Diplôme de niveau 4 (bac ou équivalent) dans le domaine de la facturation/comptabilité.\n * Expérience en établissement de santé souhaitée\n * Vous êtes à l'aise avec l'outil informatique notamment Excel, vous avez une expérience avec un logiciel DPI (Dossier patient informatisé)\n * Discrétion, sens de l'organisation et de l'analyse, autonomie et rigueur sont les principales qualités et aptitudes demandées pour occuper ce poste\n\nPoste à pourvoir à compter du 01/12/2026 pour durée de 1 à 3 mois.\n\nPossibilité d'évolution en CDI.\n\nPossibilité de logement sur place et d'indemnités kilométriques sur forfait à la semaine.\n\nSalaire selon diplôme et ancienneté, sur base de la Convention 51",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216QPZZ",
-      "created": "19/11/2026"
     },
     {
       "externalId": "216MCFK",
