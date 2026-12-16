@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:06:02.608Z",
+  "generatedAt": "2026-12-16T19:27:52.649Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,8 +22,26 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 16,
+  "count": 15,
   "offres": [
+    {
+      "externalId": "217SPLG",
+      "title": "Chargé de gestion locative en immobilier F/H",
+      "company": "SYNERGIE",
+      "source": "France Travail",
+      "profil": "Recouvrement / contentieux",
+      "location": "66 - Saint-Estève",
+      "minutes": 42,
+      "distanceKm": 27,
+      "contract": "Intérim - 1 Mois",
+      "salaryMinBrut": 2083,
+      "salaryMaxBrut": 2500,
+      "salaryRaw": "Annuel de 25000.0 Euros à 30000.0 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Nous recherchons pour l'un de nos clients, une agence immobilière, un Gestionnaire Locatif H/F.\n\nAu sein de l'agence, vous serez notamment chargé de :\n\n- Assurer la gestion administrative des dossiers locataires et propriétaires ;\n- Rédiger et suivre les baux de location ;\n- Organiser les visites et les états des lieux d'entrée et de sortie ;\n- Assurer le suivi des loyers, des charges et des éventuels impayés ;\n- Gérer les demandes des locataires et des propriétaires ;\n- Coordonner les interventions techniques et le suivi des travaux ;\n- Assurer l'accueil téléphonique et le traitement des mails ;\n- Participer au bon fonctionnement administratif de l'agence. - Vous justifiez idéalement d'une première expérience en gestion locative ou au sein d'une agence immobilière ;\n- Vous maîtrisez les outils informatiques et bureautiques ;\n- Vous êtes organisé, rigoureux et autonome ;\n- Vous possédez un excellent relationnel et le sens du service client ;\n- Vous savez gérer les priorités et faire preuve de réactivité.\n\nUne connaissance des procédures de gestion locative et de la réglementation immobilière serait un véritable atout.\n\nVos avantages Synergie:\n\n+10% IFM + 10% CP,\nCSE Synergie,\nPrime Participation + CET à 6%,\nAides et Services (Mutuelle - Logement - Garde d'enfants...)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SPLG",
+      "created": "16/12/2026"
+    },
     {
       "externalId": "217QYHH",
       "title": "COMPTABLE (H/F)",
@@ -187,24 +205,6 @@
       "created": "03/12/2026"
     },
     {
-      "externalId": "217DSNM",
-      "title": "Secrétaire commercial(e) (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 1972,
-      "salaryMaxBrut": 1972,
-      "salaryRaw": "Horaire de 13.0 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "L'entreprise\n\nNous éditons des logiciels SaaS, animons une académie IA et créons des sites web. Nous développons et vendons nos propres logiciels de gestion à des professionnels partout en France. Notre petite équipe grandit, et nous renforçons notre pôle commercial pour mieux accompagner nos prospects et nos clients.\n\nVos missions\n\nVous travaillez aux côtés de l'équipe commerciale. Vous suivez les prospects du premier contact à la signature, puis vous gérez l'administration des ventes.\n\nProspects et ventes :\n\nAccueillir les prospects (téléphone, e-mail, formulaire du site) et qualifier leur besoin\nPlanifier les démonstrations et les rendez-vous commerciaux, et préparer les dossiers\nRelancer les prospects après une démonstration ou l'envoi d'un devis\nTenir à jour le fichier clients et prospects dans notre outil de suivi (CRM)\nParticiper aux actions commerciales : campagnes d'e-mails, salons, webinaires\n\nAdministration des ventes :\n\nÉtablir les devis, préparer les contrats et suivre leur signature électronique\nPréparer l'arrivée des nouveaux clients (création des comptes, planning des formations)\nÉtablir les factures, suivre les règlements et relancer les impayés\nPréparer des tableaux de suivi de l'activité commerciale (devis envoyés, signés, chiffre d'affaires)\nGérer le courrier, les e-mails et le classement des documents\n\nRelation clients :\n\nRépondre aux questions courantes des clients et transmettre les demandes techniques à l'équipe concernée\nRepérer chez les clients actuels les besoins qui peuvent mener à une nouvelle vente\n\nProfil recherché\n\nFormation Bac à Bac+2 en assistanat commercial, gestion ou commerce (BTS NDRC, BTS SAM ou équivalent)\nExcellente expression orale et écrite, orthographe irréprochable\nAisance au téléphone, sens du contact et goût du commercial\nÀ l'aise avec les outils informatiques et curieux(se) d'apprendre un logiciel métier\nRigueur, organisation, sens du suivi et discrétion (données confidentielles)\nUne première expérience en assistanat commercial ou en administration des ventes est un plus\n\nConditions\n\nPoste basé à Perpignan, du lundi au vendredi\nVous serez formé(e) à nos logiciels dès votre arrivée",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217DSNM",
-      "created": "02/12/2026"
-    },
-    {
       "externalId": "9434137",
       "title": "Secrétaire Médical en alternance F/H - Walter Learning",
       "company": "Walter Learning",
@@ -267,24 +267,6 @@
       "hours": "39H/semaine\nTravail en journée...",
       "description": "Nous recherchons un(e) Secrétaire administratif automobile, dynamique et organisé(e) pour rejoindre notre équipe.\nDans ce rôle essentiel, vous serez en charge des tâches administratives, en assurant une communication fluide entre l'atelier, les fournisseurs et les clients. Vous jouerez un rôle clé dans la coordination des tâches quotidiennes, la gestion des dossiers et le support administratif pour garantir le bon fonctionnement des services mécanique et carrosserie. Votre énergie et votre souci du détail contribueront à maintenir un environnement de travail efficace et professionnel.\n\nHoraires : 39h - du lundi au vendredi \n\nRattaché(e) au Responsable d'Atelier, vos missions principales seront :\nAccueillir les clients et répondre aux appels téléphoniques.\nRépondre aux demandes de renseignements et prise des rendez-vous.\nParticiper à la gestion administrative quotidienne pour assurer une communication claire et efficace au sein de l'équipe.\nRéaliser les tâches administratives relatives à l'après-vente : prise de rendez-vous, encaissement, ouverture des OR, dossiers garanties, dossiers assurances, gestion des véhicules de prêt\nLa gestion administrative des garanties et des contrats de maintenance\nLe suivi et la facturation des contrats de maintenance\nSuivre les dossiers clients atelier/mécanique/carrosserie\nClasser et archiver les ordres de réparation\nMettre à jour les fiches client/matériel\nAccueillir les clients pour l'atelier\n\nProfil recherché :\nVous disposez d'une expérience réussie sur un poste similaire, idéalement acquise dans le secteur automobile.\nVous êtes une personne investie, polyvalente et motivée et vous avez le goût du travail en équipe.\nVous disposez d'un excellent relationnel et votre dynamisme et votre sourire sont vos atouts principaux,",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/216MCFK",
-      "created": "16/11/2026"
-    },
-    {
-      "externalId": "216LBKD",
-      "title": "Secretaire (H/F)",
-      "company": "CAPDET SERVICE",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDD - 6 Mois",
-      "salaryMinBrut": 1870,
-      "salaryMaxBrut": 1900,
-      "salaryRaw": "Mensuel de 1870.0 Euros à 1900.0 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "entreprise bâtiment second oeuvre 19 salariés\nplomberie , électricité, climatisation, chauffage , électroménager\nréception appel téléphonique\nplanification interventions techniciens et traitement des interventions",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216LBKD",
       "created": "16/11/2026"
     }
   ]
