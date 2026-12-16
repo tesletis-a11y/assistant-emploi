@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:40:37.981Z",
+  "generatedAt": "2026-12-16T01:21:30.016Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,8 +22,23 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 12,
+  "count": 14,
   "offres": [
+    {
+      "externalId": "217QYHH",
+      "title": "COMPTABLE (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Recouvrement / contentieux",
+      "location": "66 - SALSES LE CHATEAU",
+      "minutes": 60,
+      "distanceKm": 38,
+      "contract": "CDI",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "PME DE TRANSPORTS ROUTIERS BASEE A SALSES LE CHATEAU -NOUS RECHERCHONS UN COMPTABLE EXPERIMENTE  , CAPABLE DE METTRE EN PLACE SOUS LA SUPERVISION DE LA DIRECTION LE DEPLOIEMENT DE NOUVEAUX LOGICIELS METIERS ET COMPTABLES .  VOS PRINCIPALES TACHES : FACTURATION - SAISIE-RELANCES LETTRAGES . TITULAIRE D UN BAC + 2 EN COMPTABILITE",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217QYHH",
+      "created": "15/12/2026"
+    },
     {
       "externalId": "9712885",
       "title": "Comptable spécialisé / spécialisée recouvrement (H/F)",
@@ -59,20 +74,38 @@
       "created": "08/12/2026"
     },
     {
-      "externalId": "9710017",
-      "title": "Secrétaire (H/F)",
+      "externalId": "9807891",
+      "title": "ELEX France - Assistant administratif / Assistante administrative (H/F)",
+      "company": "ELEX France",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Saint-Estève",
+      "contract": "CDD - 12 Mois",
+      "salaryMinBrut": 2050,
+      "salaryMaxBrut": 2133,
+      "salaryRaw": "Annuel de 24600.0 Euros à 25600.0 Euros",
+      "hours": "",
+      "description": "Adenes, groupe international d'expertise après sinistre, nous sommes à la recherche d'un Assistant d'Expert Sinistre talentueux F/H pour rejoindre notre Direction des Centres Clients ELEX France, CDD 10 à 12 mois.\nEn tant qu'Assistant d'Expert Sinistre, vous jouez un rôle essentiel dans la gestion des dossiers sinistres (Dégâts des Eaux, Incendie, Catastrophes naturelles.), en apportant votre soutien administratif et organisationnel à nos experts.\nÀ ce titre, vos missions consistent à :\n\nAssister les experts sinistres dans toutes les phases du processus de gestion des dossiers en veillant à ce que les dossiers soient traités de manière efficace et en temps opportun.\nGarantir la relation avec les sinistrés, répondre aux appels téléphoniques et aux courriels des clients, en leur fournissant des informations précises et en les orientant vers les ressources appropriées.\nPréparer et saisir les rapports d'expertise, les documents juridiques et les correspondances liés aux sinistres.\nCollaborer conjointement avec les autres départements de l'entreprise pour assurer une communication fluide et une résolution efficace des sinistres.\n\nDe formation Bac+2/3 (BTS, Licence Assurance, Assistant manager, Assistant de gestion), vous avez idéalement une première expérience réussie dans l'assurance, l'expertise, ou en assistanat de gestion.\nNous apprécierons chez vous :\n\nVotre sens du service et de la satisfaction client\nVotre capacité d'analyse et de décision\nVotre capacité à travailler en équipe\nVotre sens de l'organisation et votre rigueur (gestion des pics d'activité)\nVotre réactivité, proactivité, autonomie\nVotre aisance relationnelle et vos qualités rédactionnelles\nVotre bonne humeur et votre implication\nVotre agilité sur les outils informatiques\nVotre sens aigu de la confidentialité et de l'éthique professionnelle.\n\nVous apprécierez chez nous :  \n\nNos parcours d'intégration individuels\nNotre management de proximité\nNotre accompagnement et nos formations internes\nNos opportunités d'évolution et de mobilité interne Groupe\nNotre attachement à la valeur du collectif et à la satisfaction client\nNotre politique RSE\nNotre attention pour l'équilibre vie professionnelle vie personnelle : 37h hebdomadaires avec 12 RTT annuels, flexibilité horaire d'arrivée et de départ, Télétravail.\nNos avantages sociaux: Carte tickets-restaurant et Contrat santé avec prise en charge Employeur, Epargne salariale et Compte Epargne-Temps.\nNotre modèle de Télé travail, jours fixes et flexibles, laissant le choix à chacun (plus de 100 jours annuels)\n\nRémunération annuelle, selon profil et expérience, de 24 600€ à 25 600€ sur 13 mois (13ème mois payé à partir du 1er mois de présence en entreprise).\nCDI 37h hebdomadaires (12 RTT/an).\nSi vous le souhaitez, vous bénéficierez d'un Accord Télétravail (1 jour fixe/semaine et 4 jours flexibles/mois) et également d'une Carte tickets-restaurant, d'un Contrat collectif santé avec prise en charge Employeur, d'une Epargne salariale et d'un Compte Epargne Temps.\nVous souhaitez intégrer une entreprise agile, à la culture entrepreneuriale, tournée vers l'innovation et porteuse de valeurs humaines et vous vous reconnaissez dans ce profil ? Rejoignez-nous !",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9807891",
+      "created": "15/12/2026"
+    },
+    {
+      "externalId": "217MJVX",
+      "title": "Assistant administratif et commercial (H/F)",
       "company": "Entreprise non précisée",
       "source": "France Travail",
       "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "contract": "CDD - 6 Mois",
-      "salaryMinBrut": 1898,
-      "salaryMaxBrut": 1898,
-      "salaryRaw": "Mensuel de 1898.0 Euros à 1898.0 Euros",
-      "hours": "35H/semaine",
-      "description": "Nous sommes à la recherche d'un Administratif - Secrétaire (H/F) pour un poste en Pharmacie d'Officine sous un contrat CDD à Temps plein (35 h/semaine) sur PERPIGNAN (66000 , Occitanie - France).\n\nLes missions principales seront :\n\n- Conseiller des produits de parapharmacie\n- Conseiller des produits en aromathérapie\n- Conseiller des produits en homéopathie\n- Conseiller des produits en phytothérapie\n- Conseiller des produits en micronutrition\n- Conseiller des produits vétérinaires\n- Conseiller des produits en lien avec le sport\n- Conseiller des produits en lien avec le maintien à domicile (M.A.D.)\n- Apporter des conseils et vendre des produits orthopédiques\n- Autres activités\n\n\nRéf. offre : 213455\n\nCette offre vous intéresse ?\n\nPour candidater, téléchargez l'appli ClubOfficine sur Google Play et Apple Store https://onelink.to/clubofficine",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9710017",
-      "created": "12/12/2026"
+      "location": "66 - PERPIGNAN - Marché Saint Charles",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "CDI",
+      "salaryMinBrut": 2275,
+      "salaryMaxBrut": 2275,
+      "salaryRaw": "Horaire de 15.0 Euros - à voir en fonction de l'expérience",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Acteur spécialisé dans l'import-export de fruits et légumes, notre société souhaite accueillir un(e) assistant(e) commercial(e) et administratif(ve) afin d'accompagner son développement et de contribuer au bon fonctionnement de ses activités quotidiennes.\nNous recherchons une personne impliquée, dynamique et polyvalente, qui apprécie le travail en équipe et sait faire preuve d'initiative.\nVotre rôle au quotidien:\nVéritable relais entre les différents partenaires de l'entreprise, vous occuperez une fonction essentielle dans la coordination de nos opérations commerciales et logistiques.\nVos principales responsabilités seront :\n- Gestion commerciale : assurer le suivi administratif des ventes, enregistrer et suivre les commandes, accompagner l'équipe commerciale dans ses activités.\n- Relation clients : être l'interlocuteur privilégié des clients pour le suivi de leurs dossiers, répondre à leurs demandes et participer à la résolution des éventuels litiges.\n- Coordination logistique : organiser les transports en lien avec les fournisseurs, transporteurs et clients, tout en veillant au bon déroulement des livraisons.\n- Gestion administrative logistique : préparer, vérifier et assurer le suivi des documents nécessaires aux expéditions (bons de livraison, CMR et autres documents de transport).\nVous êtes reconnu(e) pour :\n- Votre sens de l'organisation et votre rigueur.\n- Votre réactivité et votre capacité à gérer les imprévus.\n- Votre aisance relationnelle et votre esprit d'équipe.\n- Votre autonomie et votre sens des responsabilités.\n- Votre capacité à gérer plusieurs missions en parallèle.\n\nUne première expérience dans le commerce, le transport, la logistique ou le secteur des fruits et légumes demandée.\nLa connaissance du logiciel NextStation serait également appréciée\nNous serons ravis de découvrir votre candidature !\nHoraires : du lundi au vendredi, 13h à 20h, et quelques samedis dans l'année\n\nPrise de poste janvier 2027",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MJVX",
+      "created": "10/12/2026"
     },
     {
       "externalId": "217GNJR",
