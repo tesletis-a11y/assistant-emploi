@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:27:52.649Z",
+  "generatedAt": "2026-12-17T11:46:07.985Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 15,
+  "count": 14,
   "offres": [
     {
       "externalId": "217SPLG",
@@ -110,6 +110,24 @@
       "created": "08/12/2026"
     },
     {
+      "externalId": "217STPS",
+      "title": "Secrétaire / assistant technique analyse de l'eau (F/H) (H/F)",
+      "company": "ALTER EGO RH",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - PERPIGNAN",
+      "minutes": 46,
+      "distanceKm": 29,
+      "contract": "Intérim - 12 Mois",
+      "salaryMinBrut": 1972,
+      "salaryMaxBrut": 2123,
+      "salaryRaw": "Horaire de 13.0 Euros à 14.0 Euros",
+      "hours": "39H/semaine\nTravail en journée",
+      "description": "L'agence Alter Ego recrute pour l'un de ses clients, spécialisé dans le domaine de la piscine, un(e) Secrétaire administratif(ve) polyvalent(e) avec une activité liée au traitement et à l'analyse de l'eau.\n\nPoste varié associant administratif et technique, vous permettant de découvrir un nouveau domaine d'activité \n\nVous interviendrez sur deux volets complémentaires :\n\n1. Gestion administrative :\nClassement et archivage de documents.\nTri, rangement et organisation des dossiers.\nGestion et suivi de documents administratifs.\nRéalisation de diverses tâches de secrétariat.\n\n2. Suivi technique et traitement de l'eau :\nRéception des échantillons d'eau transmis par les clients.\nIdentification et enregistrement des échantillons.\nRéalisation d'analyses et de contrôles de la qualité de l'eau des piscines.\nParticipation au suivi des résultats d'analyses.\nApplication des procédures de contrôle et des consignes techniques.\nVous serez formé(e) en interne aux méthodes d'analyse et aux spécificités du traitement de l'eau. \n\nVotre profil :\nVous êtes organisé(e), rigoureux(se) et méthodique.\nVous êtes à l'aise avec les tâches administratives et les outils informatiques.\nVous avez un intérêt pour les activités techniques et les manipulations.\nVous êtes curieux(se), appliqué(e) et avez envie d'apprendre.\n\nUne première expérience en secrétariat, administratif ou dans un environnement technique est obligatoire.\nDébutant(e) accepté(e) sur la partie traitement de l'eau : une formation sera assurée en interne.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217STPS",
+      "created": "17/12/2026"
+    },
+    {
       "externalId": "9819286",
       "title": "Keolis recrute un(e) Assistant(e) Administratif(ve) et Comptable (F/H)",
       "company": "Keolis",
@@ -121,42 +139,6 @@
       "description": "Keolis est un des leaders mondiaux de la mobilité partagée et le partenaire privilégié des Autorités Organisatrices de Mobilité. Ensemble, nous co-construisons des solutions de transport en commun sûres, performantes et durables qui renforcent l'attractivité des territoires.\n\nEn 2025, le Groupe a connu une croissance significative avec un chiffre d'affaires de 7 milliards d'euros. Présent dans 13 pays, nos 68 100 collaborateurs œuvrent chaque jour à la proposition d'une alternative crédible à la voiture individuelle et ainsi à l'accélération de la transition écologique.\n\nNotre ambition est d'imaginer et de déployer des mobilités sûres et durables, au service de chaque territoire, pour une meilleure qualité de vie de tous et de chacun.\n\nVos Missions :\n\nRattaché(e) au responsable du service commercial, vous assurez la gestion de la facturation des prestations de transport, le suivi administratif des dossiers clients et participez au bon fonctionnement du service.\n\nFacturation :\nétablir et contrôler les factures clients, assurer le suivi des règlements et les relances.\n\nSuivi comptable :\ncontrôler les encaissements, suivre les recettes des conducteurs et effectuer les dépôts bancaires.\n\nGestion administrative :\nassurer le suivi des dossiers clients, la gestion des courriels et les tâches administratives courantes.\n\nRelation client :\nassurer l'accueil téléphonique et physique, répondre aux demandes et traiter les réclamations.\n\nSuivi d'activité :\nmettre à jour les tableaux de suivi, contrôler les données et collaborer avec les différents services.\n\nProfil Recherché : \n\nFormation Bac à Bac +2 en gestion, comptabilité ou administration.\n\nUne première expérience en gestion administrative, facturation ou comptabilité est souhaitée.\n\nBonne maîtrise des outils bureautiques, notamment Excel, et des logiciels de gestion.\n\nConnaissance des principes de facturation et de suivi comptable.\n\nUne expérience dans le secteur du transport de voyageurs serait un plus.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/9819286",
       "created": "16/12/2026"
-    },
-    {
-      "externalId": "217SBZP",
-      "title": "Secrétaire / assistant technique eau (F/H)",
-      "company": "ACTUAL PERPIGNAN 1083",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "Intérim - 12 Mois",
-      "salaryMinBrut": 1972,
-      "salaryMaxBrut": 2123,
-      "salaryRaw": "Horaire de 13.0 Euros à 14.0 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "ACTUAL Perpignan recrute pour l'un de ses clients, spécialisé dans le domaine de la piscine, un(e) Secrétaire administratif(ve) polyvalent(e) avec une activité liée au traitement et à l'analyse de l'eau.\nVous recherchez un poste varié associant administratif et technique ? Vous aimez apprendre et souhaitez découvrir un nouveau domaine d'activité ? Cette opportunité est faite pour vous !\nVos missions :\nVous interviendrez sur deux volets complémentaires :\n1. Gestion administrative :\nClassement et archivage de documents.\nTri, rangement et organisation des dossiers.\nGestion et suivi de documents administratifs.\nRéalisation de diverses tâches de secrétariat.\n2. Suivi technique et traitement de l'eau :\nRéception des échantillons d'eau transmis par les clients.\nIdentification et enregistrement des échantillons.\nRéalisation d'analyses et de contrôles de la qualité de l'eau des piscines.\nParticipation au suivi des résultats d'analyses.\nApplication des procédures de contrôle et des consignes techniques.\nVous serez formé(e) en interne aux méthodes d'analyse et aux spécificités du traitement de l'eau. Votre profil :\nVous êtes organisé(e), rigoureux(se) et méthodique.\nVous êtes à l'aise avec les tâches administratives et les outils informatiques.\nVous avez un intérêt pour les activités techniques et les manipulations.\nVous êtes curieux(se), appliqué(e) et avez envie d'apprendre.\nUne première expérience en secrétariat, administratif ou dans un environnement technique est obligatoire.\nDébutant(e) accepté(e) sur la partie traitement de l'eau : une formation sera assurée en interne.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SBZP",
-      "created": "16/12/2026"
-    },
-    {
-      "externalId": "217MJVX",
-      "title": "Assistant administratif et commercial (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN - Marché Saint Charles",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 2275,
-      "salaryMaxBrut": 2275,
-      "salaryRaw": "Horaire de 15.0 Euros - à voir en fonction de l'expérience",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Acteur spécialisé dans l'import-export de fruits et légumes, notre société souhaite accueillir un(e) assistant(e) commercial(e) et administratif(ve) afin d'accompagner son développement et de contribuer au bon fonctionnement de ses activités quotidiennes.\nNous recherchons une personne impliquée, dynamique et polyvalente, qui apprécie le travail en équipe et sait faire preuve d'initiative.\nVotre rôle au quotidien:\nVéritable relais entre les différents partenaires de l'entreprise, vous occuperez une fonction essentielle dans la coordination de nos opérations commerciales et logistiques.\nVos principales responsabilités seront :\n- Gestion commerciale : assurer le suivi administratif des ventes, enregistrer et suivre les commandes, accompagner l'équipe commerciale dans ses activités.\n- Relation clients : être l'interlocuteur privilégié des clients pour le suivi de leurs dossiers, répondre à leurs demandes et participer à la résolution des éventuels litiges.\n- Coordination logistique : organiser les transports en lien avec les fournisseurs, transporteurs et clients, tout en veillant au bon déroulement des livraisons.\n- Gestion administrative logistique : préparer, vérifier et assurer le suivi des documents nécessaires aux expéditions (bons de livraison, CMR et autres documents de transport).\nVous êtes reconnu(e) pour :\n- Votre sens de l'organisation et votre rigueur.\n- Votre réactivité et votre capacité à gérer les imprévus.\n- Votre aisance relationnelle et votre esprit d'équipe.\n- Votre autonomie et votre sens des responsabilités.\n- Votre capacité à gérer plusieurs missions en parallèle.\n\nUne première expérience dans le commerce, le transport, la logistique ou le secteur des fruits et légumes demandée.\nLa connaissance du logiciel NextStation serait également appréciée\nNous serons ravis de découvrir votre candidature !\nHoraires : du lundi au vendredi, 13h à 20h, et quelques samedis dans l'année\n\nPrise de poste janvier 2027",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MJVX",
-      "created": "10/12/2026"
     },
     {
       "externalId": "217GNJR",
