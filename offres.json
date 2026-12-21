@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:15:32.129Z",
+  "generatedAt": "2026-12-21T13:13:15.270Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 13,
+  "count": 12,
   "offres": [
     {
       "externalId": "217SPLG",
@@ -104,6 +104,22 @@
       "created": "08/12/2026"
     },
     {
+      "externalId": "217WCCL",
+      "title": "Assistant administratif et d'accueil (H/F)",
+      "company": "SARL EIDP LA VERONESE",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Claira",
+      "contract": "CDI",
+      "salaryMinBrut": 2115,
+      "salaryMaxBrut": 2115,
+      "salaryRaw": "Mensuel de 2115.0 Euros",
+      "hours": "39H/semaine\nTravail en journée...",
+      "description": "Présentation de l'entreprise\nEIDP La Véronèse, entreprise implantée à Claira dans les Pyrénées-Orientales, est spécialisée dans les travaux de peinture en bâtiment, de ravalement de façades, d'isolation thermique par l'extérieur et d'étanchéité.\nDans le cadre de notre organisation, nous recherchons un assistant administratif et d'accueil (H/F) pour intégrer notre équipe administrative.\n\nVos missions\nAssurer l'accueil physique et téléphonique.\nGérer les courriers et les mails entrants.\nRenseigner et orienter les clients.\nAssurer la prise de rendez-vous.\nInformer les clients des dates d'intervention.\nAssurer le suivi administratif courant des chantiers.\nSaisir et mettre à jour les informations dans les outils de gestion de l'entreprise.\nAssurer le classement et l'archivage des documents.\nAssister l'équipe administrative dans ses missions quotidiennes.\n\nProfil recherché\nExpérience professionnelle de 2 ans minimum dans un poste administratif.\nBonne expression orale et écrite.\nSens de l'accueil et du relationnel.\nRigueur, organisation et autonomie.\nDiscrétion professionnelle.\nCapacité à gérer plusieurs tâches simultanément.\nMaîtrise des outils bureautiques et de Google Workspace (Gmail, Drive, Sheets).\nAisance avec les logiciels de gestion.\nUne expérience dans le secteur du bâtiment ainsi qu'une connaissance du logiciel ProGBât seraient appréciées, sans être indispensables.\n\nConditions du poste\nContrat : CDI.\nDurée du travail : 39 heures hebdomadaires.\nLieu de travail : Claira (66530).\nTravail du lundi au vendredi.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217WCCL",
+      "created": "21/12/2026"
+    },
+    {
       "externalId": "217VRLD",
       "title": "Assistant Administratif (h/f) (H/F)",
       "company": "ADECCO",
@@ -131,24 +147,6 @@
       "description": "L'agence Alter Ego recrute pour l'un de ses clients, spécialisé dans le domaine de la piscine, un(e) Secrétaire administratif(ve) polyvalent(e) avec une activité liée au traitement et à l'analyse de l'eau.\n\nPoste varié associant administratif et technique, vous permettant de découvrir un nouveau domaine d'activité \n\nVous interviendrez sur deux volets complémentaires :\n\n1. Gestion administrative :\nClassement et archivage de documents.\nTri, rangement et organisation des dossiers.\nGestion et suivi de documents administratifs.\nRéalisation de diverses tâches de secrétariat.\n\n2. Suivi technique et traitement de l'eau :\nRéception des échantillons d'eau transmis par les clients.\nIdentification et enregistrement des échantillons.\nRéalisation d'analyses et de contrôles de la qualité de l'eau des piscines.\nParticipation au suivi des résultats d'analyses.\nApplication des procédures de contrôle et des consignes techniques.\nVous serez formé(e) en interne aux méthodes d'analyse et aux spécificités du traitement de l'eau. \n\nVotre profil :\nVous êtes organisé(e), rigoureux(se) et méthodique.\nVous êtes à l'aise avec les tâches administratives et les outils informatiques.\nVous avez un intérêt pour les activités techniques et les manipulations.\nVous êtes curieux(se), appliqué(e) et avez envie d'apprendre.\n\nUne première expérience en secrétariat, administratif ou dans un environnement technique est obligatoire.\nDébutant(e) accepté(e) sur la partie traitement de l'eau : une formation sera assurée en interne.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217STPS",
       "created": "17/12/2026"
-    },
-    {
-      "externalId": "217MJVX",
-      "title": "Assistant administratif et commercial (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN - Marché Saint Charles",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "salaryMinBrut": 2275,
-      "salaryMaxBrut": 2275,
-      "salaryRaw": "Horaire de 15.0 Euros - à voir en fonction de l'expérience",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Acteur spécialisé dans l'import-export de fruits et légumes, notre société souhaite accueillir un(e) assistant(e) commercial(e) et administratif(ve) afin d'accompagner son développement et de contribuer au bon fonctionnement de ses activités quotidiennes.\nNous recherchons une personne impliquée, dynamique et polyvalente, qui apprécie le travail en équipe et sait faire preuve d'initiative.\nVotre rôle au quotidien:\nVéritable relais entre les différents partenaires de l'entreprise, vous occuperez une fonction essentielle dans la coordination de nos opérations commerciales et logistiques.\nVos principales responsabilités seront :\n- Gestion commerciale : assurer le suivi administratif des ventes, enregistrer et suivre les commandes, accompagner l'équipe commerciale dans ses activités.\n- Relation clients : être l'interlocuteur privilégié des clients pour le suivi de leurs dossiers, répondre à leurs demandes et participer à la résolution des éventuels litiges.\n- Coordination logistique : organiser les transports en lien avec les fournisseurs, transporteurs et clients, tout en veillant au bon déroulement des livraisons.\n- Gestion administrative logistique : préparer, vérifier et assurer le suivi des documents nécessaires aux expéditions (bons de livraison, CMR et autres documents de transport).\nVous êtes reconnu(e) pour :\n- Votre sens de l'organisation et votre rigueur.\n- Votre réactivité et votre capacité à gérer les imprévus.\n- Votre aisance relationnelle et votre esprit d'équipe.\n- Votre autonomie et votre sens des responsabilités.\n- Votre capacité à gérer plusieurs missions en parallèle.\n\nUne première expérience dans le commerce, le transport, la logistique ou le secteur des fruits et légumes demandée.\nLa connaissance du logiciel NextStation serait également appréciée\nNous serons ravis de découvrir votre candidature !\nHoraires : du lundi au vendredi, 13h à 20h, et quelques samedis dans l'année\n\nPrise de poste janvier 2027",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217MJVX",
-      "created": "10/12/2026"
     },
     {
       "externalId": "217GNJR",
@@ -194,22 +192,6 @@
       "description": "Walter Learning, organisme de formation en alternance, recherche (un)e secrétaire médicale pour une de ses entreprises partenaires.\n \n \n \nVos missions en entreprise :\n\n- Accueil physique et prise en charge des patients et des usagers\n- Accueil téléphonique pour prise de rendez-vous et planification des activités du service\n- Réalisation de synthèses de dossiers médicaux\n- Facturation et suivi administratif des dossiers\n- Coordination des opérations liées au parcours des patients ou des usagers\n \n \n \nVous devez être admis dans notre école pour pouvoir passer les entretiens avec ce partenaire.\n \n \n \nUne sélection des meilleurs profils uniquement lui sera présentée.Ce poste de secrétaire médical en alternance est ouvert à toute personne motivée, qui se reconnaitra dans le descriptif suivant :\n \n- Vous êtes titulaire d'un CAP, BEP ou niveau BAC \n- Vous êtes autonome polyvalent(e) et rigoureux(se) \n- Doté(e) d'un bon relationnel et d'une bonne écoute \n- Vous possédez une bonne orthographe \n- Vous êtes à l'aise ou avez envie de progresser avec les outils bureautiques",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/9434137",
       "created": "02/12/2026"
-    },
-    {
-      "externalId": "216XPMF",
-      "title": "ASSISTANT(E) TUTELAIRE (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - PERPIGNAN",
-      "contract": "CDD - 1 Mois",
-      "salaryMinBrut": 1898,
-      "salaryMaxBrut": 1898,
-      "salaryRaw": "Mensuel de 1898.0 Euros - Plus une prime brute mensuelle de 238 € pour un temps plein",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Vous êtes secrétaire ISSUE DU MEDICO-SOCIAL. Vous devez être très à l'aise avec les saisies informatiques.\n\nSous l'autorité des responsables de Pôle, l'Assistant(e) Tutélaire travaille en étroite collaboration avec des mandataires délégués à la protection des majeurs. \nIl-Elle participe à la mise en œuvre de mesures de protection juridique dans le cadre d'une équipe pluriprofessionnelle. \nIl-Elle saisit sur logiciel métier (informations, échéanciers.) - \nIl-Elle saisit des courriers et des comptes rendus, effectue des travaux informatiques divers, du  classement et de l'archivage - Gestion électronique des documents, réception-ouverture, tri et numérisation des documents entrant et sortant, indexation, classement des documents originaux et gestion des archives.\n\nCOMPETENCES :  \nAdaptabilité et disponibilité, sens de l'organisation et capacité d'analyse, capacité à gérer les priorités et à anticiper, capacité à travailler dans l'urgence,  prise d'initiative, rigueur dans l'exécution des tâches et sens du travail en équipe, qualités rédactionnelles, sens du relationnel, bonne connaissance des dispositifs administratifs, juridiques, sociaux, médico-sociaux et sanitaires, sens de la confidentialité, maîtrise de l'outil informatique et bureautique.\n\nREMUNERATION SELON CCN66. Une prime brute mensuelle de 238 € pour un temps plein s'ajoute à la rémunération.\nPOSTE A POURVOIR jusqu'au 04/01/2027 (dans un 1er temps)\n\nLes candidatures non accompagnées d'une \"lettre de motivation\" seront refusées.\nCV et Lettre de Motivation OBLIGATOIRE.\nA défaut de réponse de notre part dans un délai de 3 semaines, votre candidature sera considérée comme non retenue.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XPMF",
-      "created": "26/11/2026"
     },
     {
       "externalId": "216MCFK",
