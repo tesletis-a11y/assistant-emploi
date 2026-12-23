@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:47:38.468Z",
+  "generatedAt": "2026-12-23T12:28:07.241Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 21,
+  "count": 22,
   "offres": [
     {
       "externalId": "9969569",
@@ -188,6 +188,22 @@
       "description": "Garage Peugeot implanté au nord de Perpignan recherche\n un(e) Gestionnaire de Garanties Automobile assurant également le secrétariat et la comptabilité (H/F)\nCDI 35h - Prise de poste rapide\n\nMissions principales :\n- Gestion des garanties constructeur Stellantis (Activité principale) :\n   - Saisie, analyse et codage des pannes selon les barèmes constructeur (réseau Peugeot / Stellantis).\n   - Établissement et suivi des demandes d'accord préalable (DAP).\n   - Validation, facturation des dossiers et suivi des recouvrements / avoirs garanties.\n   - Suivi administratif et gestion du retour des pièces sous garantie.\n\n- Secrétariat et comptabilité (Missions secondaires) :\n    - Accueil physique et téléphonique de la clientèle.\n    - Saisie de la comptabilité.\n    - Gestion des encaissements, relances factures.\n    - Traitement du courrier et gestion administrative courante.\n\nPROFIL RECHERCHÉ :\n\nExpérience :\nExigée de 3 ans minimum sur la gestion des garanties en réseau automobile (une connaissance de la marque Peugeot / groupe Stellantis est un plus).\n\nCompétences :\nMaîtris\ne des outils informatiques de gestion de garanties automobile et notions solides en comptabilité.\n\nSavoir-être : \nRigueur, autonomie, sens de l'organisation et bon relationnel client.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/214YYCH",
       "created": "08/10/2026"
+    },
+    {
+      "externalId": "9999604",
+      "title": "Apprenti Assistant administratif - IFA Perpignan H/F",
+      "company": "Aftral",
+      "source": "France Travail",
+      "profil": "Gestion administrative",
+      "location": "66 - Perpignan",
+      "contract": "CDD - 14 Mois",
+      "salaryMinBrut": 800,
+      "salaryMaxBrut": 1000,
+      "salaryRaw": "Mensuel de 800.0 Euros à 1000.0 Euros -  Mutuelle à - 9€",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Vous êtes organisé(e), rigoureux(se) et aimez être au cœur de l'action ?\n Vous avez le sens du service et appréciez le contact humain ?\n\nRejoignez AFTRAL, leader de la formation professionnelle en transport et logistique, et contribuez au bon fonctionnement de nos formations au quotidien.\n\nLe groupe AFTRAL recrute un(e) Assistant(e) de direction H/F en alternance sur la direction opérationnelle AURASUD.\n \nFormation proposée:\nEn intégrant cette alternance, tu prépareras un Titre Professionnel Assistant Administratif (Bac +2) en distanciel, accessible après le baccalauréat.\nParticularité : l'école et l'entreprise sont toutes deux AFTRAL, ce qui te permet un suivi cohérent et une immersion complète dans ton futur métier.\n\nNous ne sommes pas ouverts si vous souhaitez une alternance avec une autre école.\n\nTes missions principales: \nAu sein du centre, tu seras amené(e) à :\nRéaliser les inscriptions des candidats\nMettre en conformité des facturations clients\nRépondre aux demandes des clients\nRéaliser les tâches administratives courantes : rédaction et envoi de courriers, saisie administrative.\nMettre à jour les bases de données et tableaux de suivi.\n\nCe qu'AFTRAL te propose :\nUne expérience formatrice dans une entreprise en pleine croissance, engagée dans le développement des talents et l'innovation en formation.\nUn encadrement bienveillant et formateur.\nRémunération sur 13mois + carte tickets restaurants 11€/JOUR + mutuelle + CSE + prise en charge à 50% de l'abonnement transport.\n\nProfil recherché\nTitulaire d'un Bac ou en cours d'obtention\nÀ l'aise à l'oral comme à l'écrit\nOrganisé(e), rigoureux(se) et avec un bon sens du relationnel\nÀ l'aise avec les outils informatiques",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9999604",
+      "created": "22/12/2026"
     },
     {
       "externalId": "217JWPB",
