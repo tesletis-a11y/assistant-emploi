@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:41:29.043Z",
+  "generatedAt": "2026-12-29T17:17:03.994Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 25,
+  "count": 26,
   "offres": [
     {
       "externalId": "9969569",
@@ -209,6 +209,22 @@
       "description": "***Le poste proposé est en contrat d'alternance (Contrat d'apprentissage ou de Professionnalisation)***\nMDH Performance est une entreprise de rénovation énergétique installée à Banyuls-dels-Aspres, au sud de Perpignan spécialisée dans les installations photovoltaïques, les pompes à chaleur et les travaux d'isolation thermique.\nVos missions\nRattaché(e) à la direction, vous intervenez sur deux volets complémentaires.\n-Développement CEE\n-    Identifier les fiches d'opérations standardisées les plus porteuses pour l'entreprise et chiffrer leur valorisation (kWh cumac, primes)\n-    Suivre les évolutions réglementaires (arrêtés, fiches, coups de pouce, barèmes MaPrimeRénov') et rédiger des notes de synthèse pour la direction et les équipes commerciales\n-    Participer à la relation avec nos partenaires : obligés et délégataires CEE, mandataires, apporteurs d'affaires\n-    Contribuer à la construction de nouvelles offres et des outils d'aide à la vente (simulateurs de primes, argumentaires)\n-Gestion administrative MaPrimeRénov' et CEE\n-    Monter les dossiers d'aides de bout en bout : devis, factures, attestations sur l'honneur, cadres de contribution, justificatifs clients\n-    Contrôler la conformité et la cohérence des pièces avant dépôt (dates, montants, mentions obligatoires, critères techniques)\n-    Déposer et suivre les dossiers sur les plateformes des délégataires et de l'Anah, jusqu'au versement des primes\n-    Répondre aux demandes de compléments et aux contrôles, relancer les interlocuteurs\n-    Tenir à jour les tableaux de suivi (dossiers en cours, délais, encaissements attendus)\n-    Informer les clients de l'avancement de leur dossier\n\nProfil recherché\n-    Vous préparez un diplôme de niveau Bac+3 à Bac+5 (Licence, Licence professionnelle, Bachelor, Master) en gestion, droit, commerce, énergie ou environnement\n-    Vous faites preuve de rigueur et d'attention au détail. Un dossier d'aide se joue souvent sur une date ou une mention.\n-    Vous êtes à l'aise avec les chiffres, Excel ou Google Sheets et les plateformes en ligne\n-    Vous avez un bon relationnel et une expression écrite soignée\n-    Vous aimez comprendre un texte réglementaire et le traduire en actions concrètes\n-    Une première expérience ou un intérêt marqué pour la rénovation énergétique est un plus. Nous vous formons aux dispositifs.\n-    Contrat : apprentissage ou professionnalisation, durée alignée sur votre formation\n-    Lieu : Banyuls-dels-Aspres (66300), poste en présentiel\n-    Rythme : selon le calendrier de votre école\n-    Démarrage : dès que possible\n\n***Pour postuler :Envoyez  par mail votre CV, quelques lignes de motivation et le calendrier de votre formation  , avec pour objet « Alternance CEE / MPR ».Les candidatures sont étudiées dès réception.\"***",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217JWPB",
       "created": "08/12/2026"
+    },
+    {
+      "externalId": "218BPGJ",
+      "title": "Agent administratif (F/H)",
+      "company": "RANDSTAD PROFESSIONAL",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Elne",
+      "contract": "Intérim - 4 Mois",
+      "salaryMinBrut": 1898,
+      "salaryMaxBrut": 1898,
+      "salaryRaw": "Annuel de 22770.0 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "Dans le cadre d'un remplacement congé maternité, vous intégrez un site à 10 minutes de Perpignan sur un poste à temps plein en présentiel (horaires de journée : 8h-12h / 14h-17h) rémunéré 12,51 € brut/heure. Vous assurez au quotidien l'accueil physique, l'information et l'orientation des visiteurs ainsi que la gestion du standard téléphonique. Vous prenez également en charge la réception, le tri et l'expédition du courrier et des colis, le suivi des fournitures administratives, la rédaction de courriers, l'archivage et des saisies diverses. Polyvalent(e), vous assurez l'assistanat administratif de direction, l'organisation des déplacements professionnels et des événements du site, ainsi qu'un soutien dans le suivi administratif et commercial du portefeuille clients. Sur le volet ressources humaines, vous gérez le suivi administratif de l'intérim, apportez votre appui aux processus d'intégration et de départ des collaborateurs (onboarding/offboarding) et suivez le déploiement des formations sécurité et obligatoires. Par l'ensemble de ces missions, vous contribuez activement au bon fonctionnement de l'entreprise.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/218BPGJ",
+      "created": "29/12/2026"
     },
     {
       "externalId": "0141831",
