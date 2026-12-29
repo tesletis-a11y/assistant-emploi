@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:42:31.798Z",
+  "generatedAt": "2026-12-29T13:41:29.043Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 23,
+  "count": 25,
   "offres": [
     {
       "externalId": "9969569",
@@ -211,6 +211,48 @@
       "created": "08/12/2026"
     },
     {
+      "externalId": "0141831",
+      "title": "AGENT ADMINISTRATIF (F/H)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Elne",
+      "contract": "Intérim - 1 Mois",
+      "hours": "",
+      "description": "Notre cabinet de recrutement recherche pour l'un de ses clients, un groupe de l'industrie agroalimentaire, un Agent d'accueil et administratif H/F. Le poste est basé sur son site situé à proximité de Perpignan (66).\nDans le cadre d'un remplacement congé maternité, vous intégrez un site à 10 minutes de Perpignan sur un poste à temps plein en présentiel (horaires de journée : 8h-12h / 14h-17h) rémunéré 12,51 € brut/heure. Vous assurez au quotidien l'accueil physique, l'information et l'orientation des visiteurs ainsi que la gestion du standard téléphonique. Vous prenez également en charge la réception, le tri et l'expédition du courrier et des colis, le suivi des fournitures administratives, la rédaction de courriers, l'archivage et des saisies diverses. Polyvalent(e), vous assurez l'assistanat administratif de direction, l'organisation des déplacements professionnels et des événements du site, ainsi qu'un soutien dans le suivi administratif et commercial du portefeuille clients. Sur le volet ressources humaines, vous gérez le suivi administratif de l'intérim, apportez votre appui aux processus d'intégration et de départ des collaborateurs (onboarding/offboarding) et suivez le déploiement des formations sécurité et obligatoires. Par l'ensemble de ces missions, vous contribuez activement au bon fonctionnement de l'entreprise.\n\nDe formation Bac, vous justifiez d'une expérience de 2 années minimum.\nPour réussir sur ce poste, vous êtes capable d'assurer avec polyvalence l'accueil physique et téléphonique, l'assistanat administratif et de direction, le suivi administratif RH (intérim, intégrations, formations) ainsi que le soutien commercial. La confidentialité est un point essentiel à la bonne tenue de vos missions.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/0141831",
+      "created": "29/12/2026"
+    },
+    {
+      "externalId": "217ZVPQ",
+      "title": "Secrétaire (H/F)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Perpignan",
+      "contract": "CDI",
+      "salaryMinBrut": 1972,
+      "salaryMaxBrut": 1972,
+      "salaryRaw": "Mensuel de 1971.67 Euros",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "QUI SOMMES-NOUS ?\nNous sommes un groupe à taille humaine, actif dans le numérique et la photographie, installé à Perpignan et à Toulouse. Nous travaillons pour des entreprises, des associations et des particuliers.\n\nNos activités :\n- un logiciel de gestion par abonnement, conçu pour des établissements du secteur social : suivi quotidien, plannings, documents, facturation ;\n- la création de sites internet, d'applications et de logiciels sur mesure ;\n- la gestion des réseaux sociaux de nos clients : création de contenus et publications ;\n- des ateliers pour aider les petites entreprises, les artisans et les associations à se servir de l'intelligence artificielle ;\n- la photographie, à Perpignan et dans les Pyrénées-Orientales : grossesse, maternité, naissance et famille, mais aussi mariages, baptêmes et événements d'entreprise.\n\nVOTRE POSTE\nVous êtes le premier contact de nos clients et vous aidez l'équipe à rester organisée. Vos missions :\n- répondre au téléphone, renseigner les clients et orienter les appels ;\n- traiter les mails et le courrier ;\n- gérer les agendas et prendre les rendez-vous ;\n- préparer les devis et les factures, suivre les règlements et relancer les impayés ;\n- créer, mettre à jour et classer les dossiers clients.\n\nSelon vos envies, le poste pourra évoluer vers une part commerciale.\n\nVOTRE PROFIL\n- Vous êtes à l'aise au téléphone et vous écrivez sans fautes.\n- Vous êtes organisé(e), discret(ète) et vous aimez rendre service.\n- Vous utilisez couramment la messagerie, le traitement de texte et le tableur.\n- Débutant(e) accepté(e). Une formation ou une première expérience en secrétariat, en accueil ou en relation client est un plus.\n- Aucune compétence en informatique ou en programmation n'est demandée : nous vous formons à nos outils.\n\nCONDITIONS\n- CDI à temps plein, 35 h par semaine, du lundi au vendredi, en journée\n- Période d'essai de 2 mois, renouvelable une fois\n- 13 € brut de l'heure, soit 1 971,67 € brut par mois\n- Mutuelle d'entreprise\n- Poste basé à Perpignan (66)",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217ZVPQ",
+      "created": "28/12/2026"
+    },
+    {
+      "externalId": "0086006",
+      "title": "Assistant administratif et relations clients (F/H) CDI TEMPS PLEIN à Toulouges (66)",
+      "company": "Entreprise non précisée",
+      "source": "France Travail",
+      "profil": "Assistanat administratif",
+      "location": "66 - Toulouges",
+      "contract": "CDI",
+      "hours": "",
+      "description": "Rejoignez un acteur de référence du conseil et des services à la filière vitivinicole !\n\nLe Groupe ICV accompagne depuis plus de 50 ans les acteurs de la filière viti-vinicole dans leurs projets de production, d'innovation et de développement.\n\nAu sein de notre site de Toulouges, vous intégrerez une équipe dynamique et engagée, au cœur d'un environnement alliant expertise technique, proximité clients et esprit collaboratif.\n\nDans le cadre d'un remplacement, nous recherchons un(e) Assistant(e) Administratif(ve) polyvalent(e), véritable relais entre nos clients, notre laboratoire et les différents services du centre.\n\nVos missions\n\nRattaché(e) à la Direction du centre, vous contribuez au bon fonctionnement administratif et organisationnel du site. À ce titre, vous assurez notamment :\n\n* L'assistance administrative de la direction du centre ;\n* L'accueil physique et téléphonique des clients, adhérents et partenaires ;\n* La saisie et la mise à jour des données dans nos outils informatiques et bases de données ;\n* La gestion administrative des stocks, des commandes et des bons de livraison ;\n* La gestion physique des stocks (rangement, organisation, préparation des commandes) avec des ports de charge de 10kg maximum.\n* La facturation, le suivi des règlements et les relances clients ;\n* La préparation et le suivi de divers travaux administratifs (courriers, mailings, archivage, expéditions, suivi documentaire...) ;\n* L'édition, le contrôle et la transmission des résultats d'analyses en lien avec le laboratoire ;\n* La coordination et la circulation de l'information entre les différents services du centre.\n\nVéritable « chef d'orchestre » administratif, vous jouez un rôle essentiel dans la qualité de service apportée à nos clients et dans l'efficacité de nos équipes.\n\nVotre profil\n\nVous êtes reconnu(e) pour votre sens du service, votre rigueur et votre capacité à gérer plusieurs dossiers simultanément.\n\nFormation et expérience\n\n* Formation Bac +2 minimum (BTS Gestion de la PME, BTS Support à l'Action Managériale, DUT/BUT Gestion Administrative ou équivalent) ;\n* Expérience réussie de 2 ans minimum sur un poste administratif polyvalent.\n\nCompétences recherchées\n\n* Excellent sens de l'organisation et gestion des priorités ;\n* Aisance relationnelle et goût du travail en équipe ;\n* Qualités rédactionnelles et sens du service client ;\n* Maîtrise des outils bureautiques (Excel, Word, PowerPoint, Outlook) ;\n* Appétence pour les outils numériques et capacité à s'adapter rapidement à de nouveaux logiciels métiers ;\n* Discrétion, autonomie et fiabilité.\n* La maitrise de l'espagnol serait un plus.\n\nUne connaissance du secteur agricole, viticole serait appréciée.\n\nCe que nous vous proposons\n\n- Un CDI à temps plein au sein d'une entreprise reconnue dans la filière vitivinicole.\n\n- Un poste polyvalent et central, avec des missions variées et de nombreux échanges internes et externes.\n\n- Une intégration et un accompagnement pour vous familiariser avec nos activités et nos outils.\n\n- Un environnement de travail collaboratif et à taille humaine, favorisant l'autonomie et la prise d'initiative.\n\nOrganisation du temps de travail\n\nNotre activité est rythmée par la saison viti-vinicole. Une période de forte activité est concentrée entre août et octobre (environ 10 semaines), pouvant inclure jusqu'à 6 samedis travaillés sur cette période.\n\nConditions du poste\n\n* Contrat : CDI Temps plein annualisé\n* Lieu : Groupe ICV, Toulouges (Pyrénées-Orientales)\n* Prise de poste : au plus tôt\n* Candidature : CV et lettre de motivation à transmettre avant le 15 janvier 2027\n\nPourquoi nous rejoindre ?\n\nRejoindre l'ICV, c'est intégrer une équipe engagée où chacun contribue concrètement à la qualité du service rendu à nos clients. Votre rôle est essentiel pour assurer la fluidité des échanges, le bon fonctionnement des activités du site et la satisfaction de nos partenaires. Vous évoluerez dans un environnement convivial, au sein d'une structure reconnue pour son expertise et son ancrage territorial dans la filière vitivinicole.\n\nRémunération : 30 520,00€ par an\n\nAvantages :\n* RTT\n\nFormation:\n* Bac +2 (BTS, DUT, DEUG) (Requis)\n\nLieu du poste : En présentiel",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/0086006",
+      "created": "26/12/2026"
+    },
+    {
       "externalId": "0059245",
       "title": "Agent d'Accueil Administratif (H/F)",
       "company": "Manpower",
@@ -273,7 +315,7 @@
     },
     {
       "externalId": "217STPS",
-      "title": "Secrétaire / assistant technique analyse de l'eau (F/H) (H/F)",
+      "title": "Secrétaire / assistant technique analyse de l'eau (H/F)",
       "company": "ALTER EGO RH",
       "source": "France Travail",
       "profil": "Assistanat administratif",
@@ -286,21 +328,6 @@
       "description": "L'agence Alter Ego recrute pour l'un de ses clients, spécialisé dans le domaine de la piscine, un(e) Secrétaire administratif(ve) polyvalent(e) avec une activité liée au traitement et à l'analyse de l'eau.\n\nPoste varié associant administratif et technique, vous permettant de découvrir un nouveau domaine d'activité \n\nVous interviendrez sur deux volets complémentaires :\n\n1. Gestion administrative :\nClassement et archivage de documents.\nTri, rangement et organisation des dossiers.\nGestion et suivi de documents administratifs.\nRéalisation de diverses tâches de secrétariat.\n\n2. Suivi technique et traitement de l'eau :\nRéception des échantillons d'eau transmis par les clients.\nIdentification et enregistrement des échantillons.\nRéalisation d'analyses et de contrôles de la qualité de l'eau des piscines.\nParticipation au suivi des résultats d'analyses.\nApplication des procédures de contrôle et des consignes techniques.\nVous serez formé(e) en interne aux méthodes d'analyse et aux spécificités du traitement de l'eau. \n\nVotre profil :\nVous êtes organisé(e), rigoureux(se) et méthodique.\nVous êtes à l'aise avec les tâches administratives et les outils informatiques.\nVous avez un intérêt pour les activités techniques et les manipulations.\nVous êtes curieux(se), appliqué(e) et avez envie d'apprendre.\n\nUne première expérience en secrétariat, administratif ou dans un environnement technique est obligatoire.\nDébutant(e) accepté(e) sur la partie traitement de l'eau : une formation sera assurée en interne.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217STPS",
       "created": "17/12/2026"
-    },
-    {
-      "externalId": "217PPPC",
-      "title": "Assistant administratif et commercial / Assistante administrative (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan - Et Argelès",
-      "minutes": 46,
-      "distanceKm": 29,
-      "contract": "CDI",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Au sein d'une entreprise de menuiserie, vous serez chargé(e) des tâches administratives et commerciales :\n\n- accueil des clients, \n- traitement des appels et des demandes, \n- prise de rendez-vous sur le planning du commercial, \n- rédaction des dossiers de pose, ...\n- être en veille sur les plannings (évènementiel, chantiers, etc ...)\n\nLes compétences en communication sont très appréciées pour de petits projets (création d'affiche, de mailing, ...)Pour le reste, l'entreprise travaille avec une agence de communication.\n\nCe poste nécessite une bonne maitrise de l'orthographe et de la syntaxe.\n\nLe poste est basé sur Perpignan et Argelès, il est donc nécessaire de pouvoir se rendre en autonomie sur ces 2 sites du Département.\nPossibilité d'effectuer des heures supplémentaires sur volontariat.\n\n*** joindre impérativement une lettre de motivation et un cv à jour ***",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217PPPC",
-      "created": "14/12/2026"
     },
     {
       "externalId": "217GNJR",
