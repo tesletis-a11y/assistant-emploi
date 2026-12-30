@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:17:03.994Z",
+  "generatedAt": "2026-12-30T12:57:20.489Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 26,
+  "count": 25,
   "offres": [
     {
       "externalId": "9969569",
@@ -238,22 +238,6 @@
       "description": "Notre cabinet de recrutement recherche pour l'un de ses clients, un groupe de l'industrie agroalimentaire, un Agent d'accueil et administratif H/F. Le poste est basé sur son site situé à proximité de Perpignan (66).\nDans le cadre d'un remplacement congé maternité, vous intégrez un site à 10 minutes de Perpignan sur un poste à temps plein en présentiel (horaires de journée : 8h-12h / 14h-17h) rémunéré 12,51 € brut/heure. Vous assurez au quotidien l'accueil physique, l'information et l'orientation des visiteurs ainsi que la gestion du standard téléphonique. Vous prenez également en charge la réception, le tri et l'expédition du courrier et des colis, le suivi des fournitures administratives, la rédaction de courriers, l'archivage et des saisies diverses. Polyvalent(e), vous assurez l'assistanat administratif de direction, l'organisation des déplacements professionnels et des événements du site, ainsi qu'un soutien dans le suivi administratif et commercial du portefeuille clients. Sur le volet ressources humaines, vous gérez le suivi administratif de l'intérim, apportez votre appui aux processus d'intégration et de départ des collaborateurs (onboarding/offboarding) et suivez le déploiement des formations sécurité et obligatoires. Par l'ensemble de ces missions, vous contribuez activement au bon fonctionnement de l'entreprise.\n\nDe formation Bac, vous justifiez d'une expérience de 2 années minimum.\nPour réussir sur ce poste, vous êtes capable d'assurer avec polyvalence l'accueil physique et téléphonique, l'assistanat administratif et de direction, le suivi administratif RH (intérim, intégrations, formations) ainsi que le soutien commercial. La confidentialité est un point essentiel à la bonne tenue de vos missions.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/0141831",
       "created": "29/12/2026"
-    },
-    {
-      "externalId": "217ZVPQ",
-      "title": "Secrétaire (H/F)",
-      "company": "Entreprise non précisée",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "contract": "CDI",
-      "salaryMinBrut": 1972,
-      "salaryMaxBrut": 1972,
-      "salaryRaw": "Mensuel de 1971.67 Euros",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "QUI SOMMES-NOUS ?\nNous sommes un groupe à taille humaine, actif dans le numérique et la photographie, installé à Perpignan et à Toulouse. Nous travaillons pour des entreprises, des associations et des particuliers.\n\nNos activités :\n- un logiciel de gestion par abonnement, conçu pour des établissements du secteur social : suivi quotidien, plannings, documents, facturation ;\n- la création de sites internet, d'applications et de logiciels sur mesure ;\n- la gestion des réseaux sociaux de nos clients : création de contenus et publications ;\n- des ateliers pour aider les petites entreprises, les artisans et les associations à se servir de l'intelligence artificielle ;\n- la photographie, à Perpignan et dans les Pyrénées-Orientales : grossesse, maternité, naissance et famille, mais aussi mariages, baptêmes et événements d'entreprise.\n\nVOTRE POSTE\nVous êtes le premier contact de nos clients et vous aidez l'équipe à rester organisée. Vos missions :\n- répondre au téléphone, renseigner les clients et orienter les appels ;\n- traiter les mails et le courrier ;\n- gérer les agendas et prendre les rendez-vous ;\n- préparer les devis et les factures, suivre les règlements et relancer les impayés ;\n- créer, mettre à jour et classer les dossiers clients.\n\nSelon vos envies, le poste pourra évoluer vers une part commerciale.\n\nVOTRE PROFIL\n- Vous êtes à l'aise au téléphone et vous écrivez sans fautes.\n- Vous êtes organisé(e), discret(ète) et vous aimez rendre service.\n- Vous utilisez couramment la messagerie, le traitement de texte et le tableur.\n- Débutant(e) accepté(e). Une formation ou une première expérience en secrétariat, en accueil ou en relation client est un plus.\n- Aucune compétence en informatique ou en programmation n'est demandée : nous vous formons à nos outils.\n\nCONDITIONS\n- CDI à temps plein, 35 h par semaine, du lundi au vendredi, en journée\n- Période d'essai de 2 mois, renouvelable une fois\n- 13 € brut de l'heure, soit 1 971,67 € brut par mois\n- Mutuelle d'entreprise\n- Poste basé à Perpignan (66)",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217ZVPQ",
-      "created": "28/12/2026"
     },
     {
       "externalId": "0086006",
