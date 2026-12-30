@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:57:20.489Z",
+  "generatedAt": "2026-12-30T17:01:23.354Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 25,
+  "count": 24,
   "offres": [
     {
       "externalId": "9969569",
@@ -328,19 +328,6 @@
       "description": "L'agence Alter Ego recrute pour l'un de ses clients, spécialisé dans le domaine de la piscine, un(e) Secrétaire administratif(ve) polyvalent(e) avec une activité liée au traitement et à l'analyse de l'eau.\n\nPoste varié associant administratif et technique, vous permettant de découvrir un nouveau domaine d'activité \n\nVous interviendrez sur deux volets complémentaires :\n\n1. Gestion administrative :\nClassement et archivage de documents.\nTri, rangement et organisation des dossiers.\nGestion et suivi de documents administratifs.\nRéalisation de diverses tâches de secrétariat.\n\n2. Suivi technique et traitement de l'eau :\nRéception des échantillons d'eau transmis par les clients.\nIdentification et enregistrement des échantillons.\nRéalisation d'analyses et de contrôles de la qualité de l'eau des piscines.\nParticipation au suivi des résultats d'analyses.\nApplication des procédures de contrôle et des consignes techniques.\nVous serez formé(e) en interne aux méthodes d'analyse et aux spécificités du traitement de l'eau. \n\nVotre profil :\nVous êtes organisé(e), rigoureux(se) et méthodique.\nVous êtes à l'aise avec les tâches administratives et les outils informatiques.\nVous avez un intérêt pour les activités techniques et les manipulations.\nVous êtes curieux(se), appliqué(e) et avez envie d'apprendre.\n\nUne première expérience en secrétariat, administratif ou dans un environnement technique est obligatoire.\nDébutant(e) accepté(e) sur la partie traitement de l'eau : une formation sera assurée en interne.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/217STPS",
       "created": "17/12/2026"
-    },
-    {
-      "externalId": "217GNJR",
-      "title": "Secrétaire médical.e (H/F)",
-      "company": "MEDIPATH",
-      "source": "France Travail",
-      "profil": "Assistanat administratif",
-      "location": "66 - Perpignan",
-      "contract": "CDD - 1 Mois",
-      "hours": "35H/semaine\nTravail en journée",
-      "description": "Vous rêvez d'intégrer une entreprise en plein développement à la pointe du diagnostic et de la technique ?\n\nVous êtes à la recherche de nouveaux challenges et avez envie de participer à une mission de santé publique ?\n\nAu sein d'un cabinet médical d'anatomie et cytologies pathologiques, vos principales missions seront d'accueillir, renseigner, intégrer et traiter les dossiers des patients :\n\n * Identifier les dossiers des patients\n * Saisir les bons d'examen dans notre logiciel métier\n * Accueil physique et téléphonique\n * Mettre sous plis les compte rendu\n * Gérer les courriers\n * Gérer l'archivage\n\n\nVous êtes en lien avec vos collègues secrétaires, les techniciens, les coursiers et les animateurs/responsables de pôle et médecins.\n\nUne vidéo de l'une de nos secrétaires sera toujours plus parlante qu'une annonce, suivez ce lien: https://www.youtube.com/watch?v=4BfqIYgSV0o <https://www.youtube.com/watch?v=4BfqIYgSV0o> :)\n\nVous avez avez envie de participer à une mission de santé publique.\n\nVous êtes à l'aise avec l'informatique.\n\n\nEt sinon, travailler chez MEDIPATH, c'est :\n\n * Des MEDI'PTIT DEJ \n * Des jeux concours \n * Une prime de fin d'année \n * Une prime de participation & intéressement (selon CA) \n * Un plan épargne entreprise avec abondement de la société \n * Avantages CSE",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/217GNJR",
-      "created": "04/12/2026"
     },
     {
       "externalId": "9434137",
