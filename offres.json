@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:01:23.354Z",
+  "generatedAt": "2026-12-31T13:15:39.470Z",
   "source": "France Travail (API officielle)",
   "configUsed": {
     "communeInsee": "66230",
@@ -22,7 +22,7 @@
       "gestionnaire contentieux (gestionnaire contentieux)"
     ]
   },
-  "count": 24,
+  "count": 25,
   "offres": [
     {
       "externalId": "9969569",
@@ -175,6 +175,19 @@
       "description": "Garage Peugeot implanté au nord de Perpignan recherche\n un(e) Gestionnaire de Garanties Automobile assurant également le secrétariat et la comptabilité (H/F)\nCDI 35h - Prise de poste rapide\n\nMissions principales :\n- Gestion des garanties constructeur Stellantis (Activité principale) :\n   - Saisie, analyse et codage des pannes selon les barèmes constructeur (réseau Peugeot / Stellantis).\n   - Établissement et suivi des demandes d'accord préalable (DAP).\n   - Validation, facturation des dossiers et suivi des recouvrements / avoirs garanties.\n   - Suivi administratif et gestion du retour des pièces sous garantie.\n\n- Secrétariat et comptabilité (Missions secondaires) :\n    - Accueil physique et téléphonique de la clientèle.\n    - Saisie de la comptabilité.\n    - Gestion des encaissements, relances factures.\n    - Traitement du courrier et gestion administrative courante.\n\nPROFIL RECHERCHÉ :\n\nExpérience :\nExigée de 3 ans minimum sur la gestion des garanties en réseau automobile (une connaissance de la marque Peugeot / groupe Stellantis est un plus).\n\nCompétences :\nMaîtris\ne des outils informatiques de gestion de garanties automobile et notions solides en comptabilité.\n\nSavoir-être : \nRigueur, autonomie, sens de l'organisation et bon relationnel client.",
       "url": "https://candidat.francetravail.fr/offres/recherche/detail/214YYCH",
       "created": "08/10/2026"
+    },
+    {
+      "externalId": "218CSNJ",
+      "title": "Chargé(e) de mise à disposition et de développement commercial (H/F)",
+      "company": "TRAVAIL EMPLOI SOLIDAIRE DE LA TET",
+      "source": "France Travail",
+      "profil": "Gestion administrative",
+      "location": "66 - Ille-sur-Têt",
+      "contract": "CDI",
+      "hours": "35H/semaine\nTravail en journée",
+      "description": "L'Association TEST, association intermédiaire implantée à Ille-sur-Têt, œuvre en faveur de l'insertion professionnelle et du retour à l'emploi durable.\nElle propose des prestations de services auprès d'une clientèle diversifiée composée de particuliers, d'entreprises, d'associations et de collectivités, tout en accompagnant des personnes rencontrant des difficultés d'accès à l'emploi.\nDans le cadre du développement de son activité, l'association recrute un(e) chargé(e) de mise à disposition de personnel.\nVos missions principales\nSous la responsabilité de la direction, vous assurez la gestion et le développement de l'activité de mise à disposition de personnel.\n1. Gestion des demandes et relation clients\n- Recueillir et analyser les besoins des clients et prospects.\n- Identifier les profils adaptés aux missions demandées.\n- Développer et fidéliser un portefeuille de clients.\n- Assurer le suivi et la satisfaction des donneurs d'ordre.\n- Élaborer les devis et propositions de mise à disposition.\n2. Gestion des mises à disposition\n- Organiser et planifier les missions des salariés en fonction des besoins.\n- Assurer le rapprochement entre les besoins des clients et les compétences des salariés.\n- Établir les contrats de mise à disposition et documents administratifs associés.\n- Suivre le bon déroulement des missions et gérer les éventuels ajustements.\n- Contrôler les relevés d'heures et assurer le suivi des prestations.\n3. Suivi et accompagnement des salariés\n- Participer au recrutement et à l'évaluation des compétences des salariés.\n- Présenter les missions et les attentes des clients.\n- Assurer un suivi régulier des salariés en poste.\n- Identifier les difficultés rencontrées et contribuer à leur résolution.\n- Travailler en lien avec l'équipe chargée de l'accompagnement socioprofessionnel.\n4. Développement de l'activité\n- Prospecter de nouveaux clients et partenaires.\n- Promouvoir les services de l'association auprès des acteurs économiques et institutionnels.\n- Identifier de nouveaux marchés et opportunités de prestations.\n- Participer à la dynamique de développement de l'association.\nProfil recherché\n- Formation de niveau Bac +2 souhaitée en gestion, administration, ressources humaines ou commerce.\n- Expérience dans la gestion de personnel, le recrutement, la planification ou la relation commerciale appréciée.\n- Bonne connaissance du tissu économique local souhaitée.\n- Maîtrise des outils bureautiques et des logiciels de gestion.\nCompétences et qualités attendues\n- Excellent sens relationnel et commercial.\n- Capacité d'organisation, d'anticipation et de gestion des priorités.\n- Réactivité et capacité à gérer les imprévus.\n- Autonomie, rigueur et polyvalence.\n- Aptitude à travailler en équipe.\n- Sensibilité aux valeurs de l'économie sociale et solidaire et à l'insertion professionnelle.",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/218CSNJ",
+      "created": "31/12/2026"
     },
     {
       "externalId": "9999604",
